@@ -1,0 +1,5672 @@
+%ds left
+== осталось %d сек
+
+%i minute left
+== Осталась %i минута
+
+%i minutes left
+== Осталось %i минут
+
+%i second left
+== Осталась %i секунда
+
+%i seconds left
+== Осталось %i секунд
+
+%s wins!
+== %s победил!
+
+Abort
+== Отмена
+
+Add
+== Добавить
+
+Address
+== Адрес
+
+All
+== Все
+
+Are you sure that you want to quit?
+== Вы действительно желаете выйти?
+
+Automatically record demos
+== Записывать демо
+
+Automatically take game over screenshot
+== Делать снимок результатов игры
+
+Blue team
+== Синие
+
+Blue team wins!
+== Синие победили!
+
+Body
+== Тело
+
+Call vote
+== Голосование
+
+Change settings
+== Изменить настройки
+
+Chat
+== Чат
+
+Clan
+== Клан
+
+Client
+== Клиент
+
+Connecting to
+== Подключение к
+
+Connection Problems…
+== Проблемы со связью…
+
+Console
+== Консоль
+
+Controls
+== Управление
+
+Count players only
+== Считать только игроков
+
+Current
+== Текущий
+
+Custom colors
+== Свои цвета
+
+Delete
+== Удалить
+
+Delete demo
+== Удалить демо
+
+Demofile: %s
+== Демо: %s
+
+Demos
+== Демо
+
+Disconnect
+== Отключиться
+
+Disconnected
+== Отключено
+
+Downloading map
+== Скачивание карты
+
+Draw!
+== Ничья!
+
+Dynamic Camera
+== Динамическая камера
+
+Emoticon
+== Эмоции
+
+Error
+== Ошибка
+
+Error loading demo
+== Ошибка при загрузке демо
+
+Favorite
+== Избранный
+
+Favorites
+== Избранные
+
+Feet
+== Ноги
+
+Fire
+== Стрелять
+
+Folder
+== Папка
+
+Force vote
+== Форсировать
+
+Free-View
+== Свободный обзор
+
+Fullscreen
+== Полноэкранный（настр.)
+
+Game
+== Игра
+
+Game info
+== Информация об игре
+
+Game over
+== Игра окончена
+
+Game type
+== Тип игры
+
+Game types:
+== Типы игры:
+
+General
+== Основное
+
+Graphics
+== Графика
+
+Grenade
+== Гранатомёт
+
+Hammer
+== Молот
+
+Has people playing
+== Не пустой сервер
+
+High Detail
+== Высокая детализация
+
+Hook
+== Крюк
+
+Invalid Demo
+== Нерабочее демо
+
+Join blue
+== За синих
+
+Join red
+== За красных
+
+Jump
+== Прыжок
+
+Kick player
+== Выгнать игрока
+
+Language
+== Язык
+
+MOTD
+== MOTD
+
+Map
+== Карта
+
+Move left
+== Шаг влево
+
+Move player to spectators
+== Сделать наблюдателем
+
+Move right
+== Шаг вправо
+
+Movement
+== Перемещение
+
+Mute when not active
+== Глушить звуки, когда игра неактивна
+
+Name
+== Имя
+
+Next weapon
+== След. оружие
+
+Nickname
+== Имя
+
+No
+== Нет
+
+No password
+== Без пароля
+
+No servers found
+== Сервера не найдены
+
+No servers match your filter criteria
+== Нет серверов, подходящих под ваш фильтр
+
+Ok
+== ОК
+
+Parent Folder
+== Родительский каталог
+
+Password
+== Пароль
+
+Password incorrect
+== Неверный пароль
+
+Ping
+== Пинг
+
+Pistol
+== Пистолет
+
+Play background music
+== Включить фоновую музыку
+
+Player
+== Игрок
+
+Player country:
+== Страна игрока:
+
+Players
+== Игроки
+
+Please balance teams!
+== Сбалансируйте команды!
+
+Prev. weapon
+== Пред. оружие
+
+Quit
+== Выход
+
+Reason:
+== Причина:
+
+Red team
+== Красные
+
+Red team wins!
+== Красные победили!
+
+Remote console
+== Консоль сервера
+
+Remove
+== Удалить
+
+Remove friend
+== Удалить друга
+
+Rename demo
+== Переименовать демо
+
+Reset filter
+== Сбросить фильтры
+
+Score
+== Счёт
+
+Score limit
+== Лимит очков
+
+Scoreboard
+== Табло
+
+Screenshot
+== Снимок
+
+Server address:
+== Адрес сервера:
+
+Server info
+== Информация
+
+Server not full
+== Сервер не заполнен
+
+Shotgun
+== Дробовик
+
+Show chat
+== Показывать чат
+
+Show friends only
+== Только с друзьями
+
+Show ingame HUD
+== Показывать внутриигровой HUD
+
+Show name plates
+== Показывать имена игроков
+
+Sound
+== Звук
+
+Sound error
+== Ошибка звука
+
+Spectate
+== Наблюдать
+
+Spectate next
+== Наблюдать за след.
+
+Spectate previous
+== Наблюдать за пред.
+
+Spectator mode
+== Наблюдатель
+
+Spectators
+== Наблюдатели
+
+Stop record
+== Стоп
+
+Strict gametype filter
+== Строгий фильтр р-мов
+
+Sudden Death
+== Внезапная смерть
+
+Switch weapon on pickup
+== Переключать оружие при подборе
+
+Switch weapon when out of ammo
+== Переключать оружие без патронов
+
+Show only chat messages from friends
+== Показывать только сообщения от друзей
+
+Show clan above name plates
+== Показывать клан
+
+Automatically take statboard screenshot
+== Делать снимок результатов
+
+Team
+== Команда
+
+Team chat
+== Командный чат
+
+The audio device couldn't be initialised.
+== Аудио устройство не может быть инициализировано.
+
+The server is running a non-standard tuning on a pure game type.
+== Сервер запущен с нестандартными настройками на стандартном типе игры.
+
+Time limit: %d min
+== Лимит времени: %d
+
+Try again
+== Попробовать снова
+
+Type
+== Тип
+
+Unable to rename the demo
+== Невозможно переименовать демо
+
+Use sounds
+== Использовать звуки
+
+Use team colors for name plates
+== Использовать командные цвета имён
+
+V-Sync
+== V-Sync
+
+Version
+== Версия
+
+Vote command:
+== Команда голосования:
+
+Vote description:
+== Описание голосования:
+
+Vote no
+== Против
+
+Vote yes
+== За
+
+Voting
+== Голосование
+
+Warmup
+== Разминка
+
+Weapon
+== Оружие
+
+Yes
+== Да
+
+You must restart the game for all settings to take effect.
+== Перезапустите игру для применения изменений.
+
+Map sound volume
+== Громк. музыки с карты
+
+Enable game sounds
+== Звуки игры
+
+Enable gun sound
+== Звуки оружия
+
+Enable server message sound
+== Звуки серверных сообщений
+
+Enable regular chat sound
+== Звуки обычных сообщений
+
+Enable team chat sound
+== Звуки командных сообщений
+
+Enable highlighted chat sound
+== Звуки выделенных сообщений
+
+Show kill messages
+== Показывать сообщения о смерти
+
+Show score
+== Показывать табло счета
+
+Show names in chat in team colors
+== Выделять командный чат
+
+Show votes window after voting
+== Показывать голосование после выбора
+
+Reset
+== Сброс
+
+Search
+== Поиск
+
+Ghost
+== Тень
+
+Countries
+== Страны
+
+Types
+== Типы
+
+New name:
+== Новое имя:
+
+Sat.
+== Контр.
+
+Miscellaneous
+== Дополнительно
+
+Internet
+== Интернет
+
+Max demos
+== Максимальное кол-во демо
+
+Join game
+== Играть
+
+FSAA samples
+== FSAA сэмплов
+
+Sound volume
+== Громкость звука
+
+Max Screenshots
+== Максимальное кол-во снимков
+
+Laser
+== Лазер
+
+Hue
+== Оттен.
+
+Record demo
+== Записать демо
+
+Your skin
+== Ваш скин
+
+Reset to defaults
+== Сбросить настройки
+
+Lht.
+== Ярк.
+
+UI Color
+== Цвет интерфейса
+
+Alpha
+== Прозр.
+
+LAN
+== LAN
+
+Name plates size
+== Размер имён
+
+Show ghost
+== Показывать тень
+
+No updates available
+== Нет доступных обновлений
+
+Show other players' hook collision lines
+== Показывать коллизии крюка других игроков
+
+DDNet Client needs to be restarted to complete update!
+== Перезапустите DDNet Client для завершения обновления!
+
+Please use a different filename
+== Пожалуйста, используйте другое имя файла
+
+Show others
+== Показ. других
+
+Game paused
+== Пауза
+
+Team message
+== Командное
+
+Automatically create statboard csv
+== Записывать результаты в CSV
+
+Are you sure that you want to disconnect?
+== Вы уверены, что хотите отключиться?
+
+Remove chat
+== Удалить чат
+
+System message
+== Системное
+
+Updating…
+== Обновление…
+
+Messages
+== Сообщения
+
+New random timeout code
+== Сгенерировать новый тайм-аут код
+
+Loading DDNet Client
+== Загрузка DDNet Client
+
+Normal message
+== Обычное
+
+Connecting dummy
+== Подключение дамми
+
+Update now
+== Обновить сейчас
+
+Save ghost
+== Сохранять тень
+
+DDNet Client updated!
+== DDNet клиент обновлён!
+
+Highlighted message
+== Выделенное
+
+Demo
+== Демо
+
+Successfully saved the replay!
+== Повтор сохранен!
+
+Replay feature is disabled!
+== Функция повтора отключена!
+
+Server best:
+== Рекорд сервера:
+
+Personal best:
+== Ваш рекорд:
+
+Browser
+== Браузер
+
+Reconnect in %d sec
+== Переподключение через %d сек.
+
+Render demo
+== Рендер
+
+Replace video
+== Переместить
+
+File already exists, do you want to overwrite it?
+== Файл уже существует, хотите ли Вы перезаписать его?
+
+Disconnect Dummy
+== Отключить дамми
+
+Are you sure that you want to disconnect your dummy?
+== Вы уверены, что хотите отключить вашего дамми?
+
+Welcome to DDNet
+== Добро пожаловать в DDNet
+
+DDraceNetwork is a cooperative online game where the goal is for you and your group of tees to reach the finish line of the map. As a newcomer you should start on Novice servers, which host the easiest maps. Consider the ping to choose a server close to you.
+== DDraceNetwork - кооперативная онлайн-игра, где Вашей главной целью и целью вашей команды является достижение конца карты. Как новенький, Вы должны начать свой путь на Novice, на которых есть лёгкие карты. Также учитывайте пинг и выбирайте ближайший к вам сервер.
+
+It's recommended that you check the settings to adjust them to your liking before joining a server.
+== Перед посещением сервера рекомендуем изменить настройки на Ваш вкус.
+
+Please enter your nickname below.
+== Пожалуйста, ниже укажите ваш псевдоним.
+
+Video name:
+== Название:
+
+Show DDNet map finishes in server browser
+== Показывать пройденные карты в браузере
+
+transmits your player name to info.ddnet.org
+== передает ваш псевдоним на info.ddnet.org
+
+Exclude
+== Исключить
+
+Filter connecting players
+== Только подключившиеся
+
+Indicate map finish
+== Показ. пройденные карты
+
+Unfinished map
+== Только непройденные карты
+
+DDNet %s is out!
+== Вышел DDNet %s!
+
+Downloading %s:
+== Скачивание %s:
+
+Update failed! Check log…
+== Не удалось обновиться! Подробности в логах…
+
+Restart
+== Рестарт
+
+%.2f MiB
+== %.2f МиБ
+
+%.2f KiB
+== %.2f КиБ
+
+Length
+== Длина
+
+Date
+== Дата
+
+Fetch Info
+== Показать
+
+Connect Dummy
+== Подключить дамми
+
+Deactivate
+== Выключить
+
+Activate
+== Включить
+
+Save
+== Сохранить
+
+Clan plates size
+== Размер клана
+
+Refresh Rate
+== Частота обн.
+
+Max CSVs
+== Максимум CSV
+
+Vanilla skins only
+== Только станд. скины
+
+Fat skins (DDFat)
+== Толстые скины
+
+Skin prefix
+== Префикс скина
+
+Hook collisions
+== Коллизии крюка
+
+Pause
+== Пауза
+
+Kill
+== Респаун
+
+Zoom in
+== Приблизить
+
+Zoom out
+== Отдалить
+
+Default zoom
+== Ст. масштаб
+
+Show all
+== Показ. всех
+
+Toggle dyncam
+== Смена дин. камеры
+
+Toggle dummy
+== Переключение дамми
+
+Toggle ghost
+== Переключить тень
+
+Dummy copy
+== Повт. движений
+
+Hammerfly dummy
+== Полёт с дамми
+
+Converse
+== Личный чат
+
+Statboard
+== Статистика
+
+Lock team
+== Закрыть команду
+
+Show entities
+== Показ. тайлы
+
+Show HUD
+== Показ. HUD
+
+may cause delay
+== создает задержку
+
+Screen
+== Экран
+
+Enable long pain sound (used when shooting in freeze)
+== Включить звук продолжительной боли (при стрельбе во фризе)
+
+HUD
+== HUD
+
+DDNet
+== DDNet
+
+Friend message
+== Дружеское
+
+Save the best demo of each race
+== Сохранять лучшее демо каждой карты
+
+Default length
+== Станд. длина
+
+Enable replays
+== Включить записи
+
+Gameplay
+== Геймплей
+
+Overlay entities
+== Наложение
+
+Size
+== Разм.
+
+Show text entities
+== Показ. текст
+
+Show others (own team only)
+== Показ. только вашу команду
+
+AntiPing
+== Антипинг
+
+AntiPing: predict other players
+== Предсказывать положение игроков
+
+AntiPing: predict weapons
+== Предсказывать оружия
+
+AntiPing: predict grenade paths
+== Предсказывать траекторию гранат
+
+Show tiles layers from BG map
+== Показывать тайловые слои фона
+
+DDNet %s is available:
+== Доступен DDNet %s:
+
+Check now
+== Проверить
+
+Time
+== Время
+
+Follow
+== Следить
+
+Frags
+== Убийства
+
+Deaths
+== Смерти
+
+Suicides
+== Респауны
+
+Ratio
+== Соотношение
+
+Net
+== Сальдо
+
+FPM
+== У/мин
+
+Spree
+== Серия
+
+Best
+== Лучшее
+
+Grabs
+== Захватов
+
+1 new mention
+== 1 упоминание
+
+%d new mentions
+== %d упоминаний
+
+9+ new mentions
+== 9+ упоминаний
+
+Client message
+== Клиентское
+
+Warning
+== Предупреждение
+
+Use k key to kill (restart), q to pause and watch other players. See settings for other key binds.
+== Используйте кнопку k, чтобы возродиться, q для паузы и наблюдения за остальными игроками. Ознакомьтесь с остальными биндами в настройках.
+
+Speed
+== Скорость
+
+Markers
+== Маркеры
+
+Skip the main menu
+== Пропускать главное меню
+
+https://wiki.ddnet.org/
+== https://wiki.ddnet.org/wiki/Main_Page/ru
+
+Website
+== Сайт
+
+Settings
+== Настройки
+
+Stop server
+== Остановить сервер
+
+Run server
+== Запустить сервер
+
+Server executable not found, can't run server
+== Файл сервера не найден, не удалось запустить сервер
+
+Editor
+== Редактор
+
+News
+== Новости
+
+%d of %d servers
+== %d из %d серверов
+
+%d of %d server
+== %d из %d сервера
+
+%d players
+== %d игроков
+
+%d player
+== %d игрок
+
+Download skins
+== Подкачивать скины
+
+Learn
+== Обучение
+
+[Start menu]
+Play
+== Играть
+
+Debug mode enabled. Press Ctrl+Shift+D to disable debug mode.
+== Отладка включена. Нажмите Ctrl+Shift+D, чтобы выйти.
+
+Existing Player
+== Существующий игрок
+
+Your nickname '%s' is already used (%d points). Do you still want to use it?
+== Ваш псевдоним '%s' уже существует (%d поинтов). Вы уверены, что хотите использовать его?
+
+Checking for existing player with your name
+== Проверка на наличие игрока с таким же именем
+
+Theme
+== Тема
+
+Demos directory
+== Папка с демо
+
+Smooth Dynamic Camera
+== Плавная дин. камера
+
+Themes directory
+== Папка с темами
+
+Skin Database
+== База данных скинов
+
+Skins directory
+== Папка со скинами
+
+Game sound volume
+== Громкость игры
+
+Chat sound volume
+== Громкость чата
+
+Background music volume
+== Громкость фоновой музыки
+
+Assets
+== Текстуры
+
+Use old chat style
+== Использовать старый чат
+
+Use current map as background
+== Использовать данную карту как фон
+
+Emoticons
+== Эмоции
+
+Particles
+== Частицы
+
+Assets directory
+== Расп. текстур
+
+Manual
+== Вруч.
+
+Race
+== Забег
+
+Auto
+== Авто
+
+Replay
+== Запись
+
+Entities
+== Наложение
+
+The width of texture %s is not divisible by %d, or the height is not divisible by %d, which might cause visual bugs.
+== Ширина текстуры %s не делится на %d или же его высота не делится на %d, что может повлиять на графику.
+
+Dummy
+== Дамми
+
+Preview
+== Предпросмотр
+
+Background
+== Фон
+
+Chat command
+== Чат-команда
+
+Discord
+== Discord
+
+https://ddnet.org/discord
+== https://ddnet.org/discord
+
+AFR
+== AFR
+
+ASI
+== ASI
+
+AUS
+== AUS
+
+EUR
+== EUR
+
+NA
+== NA
+
+SA
+== SA
+
+CHN
+== CHN
+
+Getting server list from master server
+== Получение списка серверов от мастер-сервера
+
+Leak IP
+== Передавать IP
+
+Windowed
+== Оконный
+
+Windowed borderless
+== Оконный без рамки
+
+Desktop fullscreen
+== Полноэкранный
+
+Are you sure that you want to disconnect and switch to a different server?
+== Вы уверены, что хотите отключиться и перейти на другой сервер?
+
+The format of texture %s is not RGBA which will cause visual bugs.
+== Формат текстуры %s не соотвествует RGBA, что может повлечь артефакты.
+
+Join Tutorial Server
+== Начать туториал
+
+Skip Tutorial
+== Пропустить туториал
+
+Settings file
+== Файл настроек
+
+Config directory
+== Путь к настройкам
+
+Windowed fullscreen
+== Оконный на весь экран
+
+Renderer
+== Рендерер
+
+default
+== станд.
+
+custom
+== перс.
+
+auto
+== авто
+
+Run on join
+== Запускать при входе
+
+Chat command (e.g. showall 1)
+== Чат-команда (напр. showall 1)
+
+Tutorial
+== Туториал
+
+Position:
+== Позиция
+
+Speed:
+== Скорость
+
+Angle:
+== Угол
+
+Trying to determine UDP connectivity…
+== Попытка определить UDP соединение…
+
+UDP seems to be filtered.
+== Похоже, что UDP фильтруется.
+
+UDP and TCP IP addresses seem to be different. Try disabling VPN, proxy or network accelerators.
+== Похоже, что UDP и TCP IP отличаются. Попробуйте отключить VPN, прокси и ускорители сети.
+
+No answer from server yet.
+== Сервер еще не ответил.
+
+Download community skins
+== Вкл. скины сообщества
+
+Choose UI style
+== Выберите стиль интерфейса
+
+Choose default eyes when joining a server
+== Выберите стандартные глаза при подключении к серверу
+
+Enable controller
+== Включить контроллер
+
+[Ingame controller mode]
+Relative
+== Относительный
+
+[Ingame controller mode]
+Absolute
+== Абсолютный
+
+Ingame controller mode
+== Режим контроллера в игре
+
+Ingame controller sens.
+== Чувств. в игре
+
+UI controller sens.
+== Чувств. в меню
+
+Controller jitter tolerance
+== Устойчивость к движению контроллера
+
+Status
+== Состояние
+
+Aim bind
+== Привязка оси
+
+Mouse
+== Мышь
+
+Ingame mouse sens.
+== Чувств. в игре
+
+UI mouse sens.
+== Чувств. в меню
+
+Controller
+== Контроллер
+
+Allows maps to render with more detail
+== Позволяет более детализированную прорисовку карты
+
+Show dummy actions
+== Показывать действия дамми
+
+Show player position
+== Показывать позицию игрока
+
+Show player speed
+== Показывать скорость игрока
+
+Show player target angle
+== Показывать угол прицела игрока
+
+Show freeze bars
+== Показывать индикатор фриза
+
+Opacity of freeze bars inside freeze
+== Прозрачность индикатора фриза
+
+Normal Color
+== Обычный цвет
+
+Highlight Color
+== Цвет выделения
+
+When you cross the start line, show a ghost tee replicating the movements of your best time
+== Показывать тень, повторяющую лучшее прохождение, при пересечении стартовой линии
+
+Opacity
+== Прозр.
+
+Adjust the opacity of entities belonging to other teams, such as tees and name plates
+== Регулирует прозрачность объектов другой команды, такие как Tee и имена.
+
+Quads are used for background decoration
+== Квады используются для украшения фона
+
+Tries to predict other entities to give a feel of low latency
+== Пытается предсказать другие объекты, чтобы придать ощущение низкой задержки
+
+Extras
+== Доп.
+
+Super
+== Супер
+
+Team %d
+== Команда %d
+
+Preparing demo playback
+== Подготовка воспроизведения демо
+
+Connected
+== Подключено
+
+Loading map file from storage
+== Загрузка файлов карты из памяти
+
+Initializing components
+== Подготовка компонентов
+
+Initializing assets
+== Подготовка ресурсов
+
+Initializing map logic
+== Подготовка алгоритмов карты
+
+Sending initial client info
+== Отправка начальных данных о клиенте
+
+Getting game info
+== Получение игровых данных
+
+Requesting to join the game
+== Запрашивается подключение к игре
+
+Loading menu images
+== Загрузка изображений меню
+
+Loading demo files
+== Загрузка файлов демо
+
+Loading ghost files
+== Загрузка файлов тени
+
+Loading skin files
+== Загрузка файлов скинов
+
+Appearance
+== Отображение
+
+Name Plate
+== Доп. игровая инф.
+
+Hook Collisions
+== Крюк
+
+Show health, shields and ammo
+== Показывать здоровье, щиты и патроны
+
+DDRace HUD
+== DDRace HUD
+
+Show DDRace HUD
+== Показывать DDRace HUD
+
+Show jumps indicator
+== Показывать индикатор прыжка
+
+Hook collision line
+== Линия коллизии крюка
+
+Hook collision line opacity
+== Прозрачность линии
+
+Your movements are not taken into account when calculating the line colors
+== Ваше перемещение не учитывается при расчете цвета линии коллизии
+
+Loading assets
+== Загрузка ресурсов
+
+Loading race demo files
+== Загрузка демо записей
+
+Loading sound files
+== Загрузка звуковых файлов
+
+Why are you slowmo replaying to read this?
+== Ну и зачем же ты читаешь это в слоу-мо?
+
+Play the current demo
+== Включить демо
+
+Pause the current demo
+== Поставить на паузу
+
+Stop the current demo
+== Остановить демо
+
+Slow down the demo
+== Замедлить демо
+
+Speed up the demo
+== Ускорить демо
+
+Export cut as a separate demo
+== Экспортировать отрезок отдельно
+
+Toggle keyboard shortcuts
+== Включить горячие клавиши
+
+Weapons
+== Оружия
+
+Rifle Laser Outline Color
+== Цвет обводки лазера
+
+Rifle Laser Inner Color
+== Цвет лазера
+
+Shotgun Laser Outline Color
+== Цвет обводки лазера дробовика
+
+Shotgun Laser Inner Color
+== Цвет лазера дробовика
+
+Door Laser Outline Color
+== Цвет обводки двери
+
+Door Laser Inner Color
+== Цвет двери
+
+Freeze Laser Outline Color
+== Цвет обводки фриз лазера
+
+Freeze Laser Inner Color
+== Цвет фриз лазера
+
+Menu opened. Press Esc key again to close menu.
+== Открыто меню. Нажмите Esc, чтобы закрыть его
+
+Set all to Rifle
+== Цвет всех как у лазера
+
+Cancel
+== Отмена
+
+File '%s' already exists, do you want to overwrite it?
+== Файл '%s' уже существует, хотите его перезаписать?
+
+Are you sure that you want to remove the player '%s' from your friends list?
+== Вы уверены, что хотите удалить игрока '%s' из списка ваших друзей?
+
+Are you sure that you want to remove the clan '%s' from your friends list?
+== Вы уверены, что хотите удалить клан '%s' из списка ваших друзей?
+
+Go back one tick
+== Отмотать назад на один тик
+
+Go forward one tick
+== Промотать вперед на один тик
+
+Go back one marker
+== Вернуться назад на один маркер
+
+Go forward one marker
+== Пройти вперед на один маркер
+
+Are you sure that you want to delete the demo '%s'?
+== Вы уверены, что хотите удалить демо '%s'?
+
+Unable to delete the demo '%s'
+== Невозможно удалить демо '%s'
+
+Reset controls
+== Сброс настроек
+
+Are you sure that you want to reset the controls to their defaults?
+== Вы уверены, что хотите сбросить игру до настроек по умолчанию?
+
+[Graphics error]
+Failed during initialization. Try to change gfx_backend to OpenGL or Vulkan in settings_ddnet.cfg in the config directory and try again.
+== Ошибка во время инициализации. Попробуйте изменить gfx_backend на OpenGL или Vulkan в settings_ddnet.cfg в папке конфигурационных файлов и повторите попытку.
+
+[Graphics error]
+An error during command recording occurred. Try to update your GPU drivers.
+== Произошла ошибка во время выполнения команды записи. Попробуйте обновить драйверы видеокарты.
+
+[Graphics error]
+A render command failed. Try to update your GPU drivers.
+== Команда рендеринга не выполнена. Попробуйте обновить драйверы видеокарты.
+
+[Graphics error]
+Submitting the render commands failed. Try to update your GPU drivers.
+== Отправка команд рендеринга не удалась. Попробуйте обновить драйверы видеокарты.
+
+[Graphics error]
+Failed to swap framebuffers. Try to update your GPU drivers.
+== Не удалось выполнить подкачку кадровых буферов. Попробуйте обновить драйверы видеокарты.
+
+[Graphics error]
+Unknown error. Try to change gfx_backend to OpenGL or Vulkan in settings_ddnet.cfg in the config directory and try again.
+== Неизвестная ошибка. Попробуйте изменить gfx_backend на OpenGL или Vulkan в settings_ddnet.cfg в папке config и повторите попытку.
+
+[Graphics error]
+Could not initialize the given graphics backend, reverting to the default backend now.
+== Не удалось инициализировать заданный графический модуль, возврат к модулю по умолчанию.
+
+Open the directory that contains the demo files
+== Открыть папку с демо записями
+
+Open the settings file
+== Открытие файла настроек
+
+Open the directory that contains the configuration and user files
+== Открыть папку конфигурационных файлов
+
+Open the directory to add custom themes
+== Открыть папку пользовательских тем
+
+Open the directory to add custom skins
+== Открыть папку пользовательских скинов
+
+No controller found. Plug in a controller.
+== Контроллер не найден. Подключите контроллер.
+
+Unregister protocol and file extensions
+== Отвязать протокол и расширения файлов
+
+Open the directory to add custom assets
+== Открыть папку пользовательского контента
+
+[Graphics error]
+Could not initialize the given graphics backend, this is probably because you didn't install the driver of the integrated graphics card.
+== Не удалось инициализировать данный графический модуль, что, возможно, связано с тем, что вы не установили драйвер встроенной видеокарты.
+
+Could not save downloaded map. Try manually deleting this file: %s
+== Не удалось сохранить загруженную карту. Попробуйте удалить этот файл вручную: %s
+
+Copy info
+== Cкопировать данные
+
+Create a random skin
+== Создать случайный скин
+
+Online clanmates (%d)
+== Участники клана (%d)
+
+[friends (server browser)]
+Offline (%d)
+== Не в сети (%d)
+
+Click to select server. Double click to join your friend.
+== Нажмите, чтобы выбрать сервер. Нажмите дважды, чтобы присоединиться.
+
+Click to remove this player from your friends list.
+== Нажмите, чтобы удалить игрока из списка друзей.
+
+Click to remove this clan from your friends list.
+== Нажмите, чтобы исключить клан из списка.
+
+A demo with this name already exists
+== Демо с таким именем уже существует
+
+No server selected
+== Сервер не выбран
+
+Mark the beginning of a cut (right click to reset)
+== Отметить начало отрезка (нажмите ПКМ, чтобы сбросить)
+
+Mark the end of a cut (right click to reset)
+== Отметить конец отрезка (нажмите ПКМ, чтобы сбросить)
+
+Close the demo player
+== Закрыть проигрыватель демо
+
+Export demo cut
+== Экспортировать отрезок демо
+
+Cut interval
+== Интервал отрезка
+
+Cut length
+== Длина отрезка
+
+Axis
+== Ось
+
+Graphics card
+== Видеокарта
+
+Quitting. Please wait…
+== Выход из игры. Пожалуйста, подождите…
+
+Restarting. Please wait…
+== Перезапуск игры. Пожалуйста, подождите…
+
+Multi-View
+== Мульти-просмотр
+
+Rename folder
+== Переименовать папку
+
+A folder with this name already exists
+== Папка с таким именем уже существует
+
+Unable to rename the folder
+== Не удалось переименовать папку
+
+(paused)
+== (приостановленно)
+
+All combined
+== Все вместе
+
+Folder Link
+== Ссылка на папку
+
+Are you sure that you want to delete the folder '%s'?
+== Вы уверены, что хотите удалить папку '%s'?
+
+Delete folder
+== Удалить папку
+
+Unable to delete the folder '%s'. Make sure it's empty first.
+== Невозможно удалить папку '%s'. Сначала убедитесь, что она пуста.
+
+Moved ingame
+== Перемещены в игре
+
+Go back the specified duration
+== Отмотать назад на заданное время
+
+[Demo player duration]
+%s min.
+== %s мин.
+
+[Demo player duration]
+%s sec.
+== %s сек.
+
+Change the skip duration
+== Изменить продолжительность шага
+
+Go forward the specified duration
+== Промотать вперед на заданное время
+
+Render cut to video
+== Рендеринг отрезка в видео
+
+Error playing demo
+== Ошибка воспроизведения демо
+
+Some map images could not be loaded. Check the local console for details.
+== Некоторые изображения на карте не удалось загрузить. Проверьте детали в локальной консоли.
+
+Some map sounds could not be loaded. Check the local console for details.
+== Некоторые звуки на карте не удалось загрузить. Проверьте детали в локальной консоли.
+
+Loading menu themes
+== Загрузка тем меню
+
+Render complete
+== Рендеринг завершен
+
+Videos directory
+== Папка с видео
+
+Video was saved to '%s'
+== Видео было сохранено в '%s'
+
+No demo selected
+== Демо не выбрано
+
+Created
+== Создано
+
+Netversion
+== Версия сети
+
+[Demo details]
+map not included
+== карта отсутствует
+
+Ghosts directory
+== Папка теней
+
+Activate all
+== Активировать все
+
+Deactivate all
+== Отключить все
+
+Enable ghost
+== Включить тень
+
+Only save improvements
+== Сохранять только лучшее
+
+Regular background color
+== Обычный цвет фона
+
+Entities background color
+== Цвет фона при наложении
+
+Saving settings to '%s' failed
+== Не получилось сохранить настройки в '%s'
+
+Searching
+== Поиск
+
+Enter Username
+== Введите имя
+
+Enter Password
+== Введите пароль
+
+NOT CONNECTED
+== НЕТ ПОДКЛЮЧЕНИЯ
+
+Match %d of %d
+== %d совпадения из %d
+
+No results
+== Не найдено
+
+Lines %d - %d (%s)
+== Строки %d - %d (%s)
+
+Locked
+== Зафиксированные
+
+Press a key…
+== Нажмите любую кнопку…
+
+Are you sure that you want to restart?
+== Вы уверены, что хотите начать заново?
+
+There's an unsaved map in the editor, you might want to save it.
+== В редакторе есть несохраненная карта, возможно, вы хотите её сохранить.
+
+Continue anyway?
+== Все равно продолжить?
+
+Communities
+== Сообщества
+
+Info Messages
+== Инф. Сообщения
+
+Show local time always
+== Всегда показывать местное время
+
+Chat font size
+== Размер шрифта в чате
+
+Chat width
+== Ширина чата
+
+Authed name color in scoreboard
+== Цвет администратора в табло
+
+Same clan color in scoreboard
+== Цвет клана в табло
+
+Show finish messages
+== Показывать сообщения о финишах
+
+Failed saving the replay!
+== Не удалось сохранить запись!
+
+Error saving settings
+== Ошибка при сохранении настроек
+
+Following
+== Текущие
+
+Loading commands…
+== Загрузка команд…
+
+Main menu
+== Главное меню
+
+Server filter
+== Фильтр серверов
+
+Friends
+== Друзья
+
+Loading…
+== Загрузка…
+
+Loading demo file from storage
+== Загрузка демо из файлового хранилища
+
+%d/%d KiB (%.1f KiB/s)
+== %d/%d КиБ (%.1f КиБ/с)
+
+No login required
+== Без логина
+
+Player info change cooldown
+== Кулдаун смены данных об игроке
+
+Tee
+== Тии
+
+Always show chat
+== Всегда показывать чат
+
+Show only chat messages from team members
+== Показывать сообщения только от команды
+
+Show hook strength icon indicator
+== Показывать иконку индикатора силы крюка
+
+Show hook strength number indicator
+== Показывать номер индикатора силы крюка
+
+Show own player's hook collision line
+== Показывать линию крюка
+
+Always show own player's hook collision line
+== Всегда показывать линию крюка
+
+Always show other players' hook collision lines
+== Всегда показывать линию крюка других игроков
+
+[Spectating]
+Following %s
+== Наблюдение за %s
+
+Example of usage
+== Пример использования
+
+Round %d/%d
+== Раунд %d/%d
+
+[Spectators]
+%d others…
+== %d остальных…
+
+[Team and size]
+%d\n(%d/%d)
+== %d\n(%d/%d)
+
+Team %d (%d/%d)
+== Команда %d (%d/%d)
+
+https://wiki.ddnet.org/wiki/Mapping
+== https://wiki.ddnet.org/wiki/Mapping/ru
+
+Could not resolve connect address '%s'. See local console for details.
+== Не удалось определить адрес подключения '%s'. Подробности в локальной консоли.
+
+Connect address error
+== Ошибка адреса подключения
+
+Could not connect dummy
+== Невозможно подключить дамми
+
+Dummy is not allowed on this server
+== Дамми не разрешен на этом сервере
+
+Please wait…
+== Пожалуйста, подождите…
+
+Show client IDs (scoreboard, chat, spectator)
+== Показывать ID клиента (табло, чат, наблюдатель)
+
+Are you sure that you want to delete '%s'?
+== Вы уверены, что хотите удалить '%s'?
+
+Delete skin
+== Удалить скин
+
+Basic
+== Пресеты
+
+Custom
+== Кастомизация
+
+Unable to delete skin
+== Невозможно удалить скин
+
+Some fonts could not be loaded. Check the local console for details.
+== Некоторые шрифты не удалось загрузить. Проверьте детали в локальной консоли.
+
+Save skin
+== Сохранить скин
+
+Are you sure you want to save your skin? If a skin with this name already exists, it will be replaced.
+== Вы уверены, что хотите сохранить ваш скин? Если скин с этим именем уже существует, он будет заменен.
+
+Unable to save the skin
+== Не удалось сохранить скин
+
+Unable to save the skin with a reserved name
+== Не удалось сохранить скин с зарезервированным именем
+
+No local servers found (ports %d-%d)
+== Локальные серверы не найдены (порты %d-%d)
+
+[Hertz]
+Hz
+== Гц
+
+[skins]
+Body
+== Тело
+
+[skins]
+Marking
+== Отметка
+
+[skins]
+Decoration
+== Украшение
+
+[skins]
+Hands
+== Руки
+
+[skins]
+Feet
+== Ноги
+
+[skins]
+Eyes
+== Глаза
+
+Online friends (%d)
+== Друзья в сети (%d)
+
+Add friends by entering their name below or by clicking their name in the player list.
+== Чтобы добавить друзей, впишите их имена ниже или нажмите по их имени в списке игроков.
+
+Add clanmates by entering their clan below and leaving the name blank.
+== Чтобы добавить соклановцев, впишите их клан и оставьте имя пустым.
+
+Edit touch controls
+== Изменить сенсорное управление
+
+Close
+== Закрыть
+
+Save changes
+== Сохранить изменение
+
+Error saving touch controls
+== Ошибка при сохранении сенсорного управления
+
+Could not save touch controls to file. See local console for details.
+== Не удалось сохранить сенсорное управление в файл. Просмотрите локальную консоль для подробностей.
+
+Unsaved changes
+== Несохранённые изменения
+
+Discard changes
+== Отменить изменения
+
+Are you sure that you want to discard the current changes to the touch controls?
+== Вы уверены что хотите отменить изменения сенсорного управления?
+
+Are you sure that you want to reset the touch controls to default?
+== Вы уверены, что хотите сбросить сенсорное управление
+
+Import from clipboard
+== Импортировать из буфера обмена
+
+Are you sure that you want to import the touch controls from the clipboard? This will overwrite your current touch controls.
+== Вы уверены, что хотите импортировать сенсорное управление из буфера обмена? Это перезапишет ваше действующее сенсорное управление.
+
+Export to clipboard
+== Экспортировать в буфер обмена
+
+Direct touch input while ingame
+== Сенсорный ввод напрямую пока вы находитесь в игре
+
+[Direct touch input]
+Disabled
+== Отменено
+
+[Direct touch input]
+Active action
+== Активное действие
+
+[Direct touch input]
+Aim
+== Прицеливаться
+
+[Direct touch input]
+Fire
+== Стрелять
+
+[Direct touch input]
+Hook
+== Крюк
+
+Direct touch input while spectating
+== Сенсорный ввод напрямую пока вы в режиме наблюдателя
+
+Error loading touch controls
+== Ошибка при загрузке сенсорного управления
+
+Could not load touch controls from file. See local console for details.
+== Не удалось загрузить сенсорное управление из файла. Просмотрите локальную консоль для подробностей.
+
+Could not load default touch controls from file. See local console for details.
+== Не удалось загрузить стандартное сенсорное управление из файла. Просмотрите локальную консоль для подробностей.
+
+Could not load touch controls from clipboard. See local console for details.
+== Не удалось загрузить сенсорное управление из буфера обмена. Просмотрите локальную консоль для подробностей.
+
+Width of your own hook collision line
+== Ширина вашей линии коллизий крюка
+
+Width of others' hook collision line
+== Ширина чужих линий коллизий крюка
+
+Preview 'Hook collisions' being pressed
+== Предпросмотр нажатия 'Коллизий крюка'
+
+Aim
+== Прицеливаться
+
+Active: Fire
+== Активно: Стрелять
+
+Active: Hook
+== Активно: Крюк
+
+"%s" is not compatible with pnglite and cannot be loaded by old DDNet versions:
+== "%s" не совместим с pnglite и не может быть загружен старыми версиями DDNet:
+
+Auto-sync player camera
+== Автоматически синхронизировать камеру игрока
+
+[Auto camera]
+Disabled
+== Выключено
+
+[Auto camera]
+Enabled
+== Включено
+
+[Auto camera]
+Unavailable for this player
+== Недостуно для этого игрока
+
+[Auto camera]
+Inactive
+== Неактивно
+
+[Auto camera]
+Active
+== Активно
+
+Loading maps…
+== Загрузка карт…
+
+[Spectating Camera Mode Icon]
+AUTO
+== АВТО
+
+Toggle auto camera
+== Включить авто камеру
+
+https://wiki.ddnet.org/wiki/Touch_controls
+== https://wiki.ddnet.org/wiki/Touch_controls
+
+Community
+== Сообщество
+
+[Team status]
+forbidden
+== запрещены
+
+[Team status]
+solo
+== соло
+
+[Team status]
+allowed
+== разрешены
+
+[Team status]
+required
+== требуются
+
+Teams
+== Команды
+
+[Team size]
+minimum
+== минимум
+
+[Team size]
+maximum
+== максимум
+
+Saves file
+== Файл сохранения
+
+Open the saves file
+== Открыть файл сохранения
+
+Show FPS
+== Показывать FPS
+
+Renders your frame rate in the top right
+== Отображает частоту кадров в правом верхнем углу
+
+[Translation credits: Add your own name here when you update translations]
+English translation by the DDNet Team
+== Русский перевод выполнен: kaddyd, carzil, RaZeR[RT], BotanEgg, Bananbl4, Arion WT, gerdoe, Vy0x2, Anime.pdf, ban+eblan, ByFox, Sedonya, WTF, Риксед, oxyzo и 4ipset
+
+Show spectator cursor
+== Показывать курсор других при наблюдении
+
+Show client IDs in name plates
+== Показывать ID клиента в именах
+
+Hook Strength
+== Сила крюка
+
+Size of hook strength icon and number indicator
+== Размер иконки силы крюка и индикатора числа
+
+Key Presses
+== Действия игроков
+
+Size of key press icons
+== Размер иконок действий игроков
+
+Server could not be started. Make sure to grant the notification permission in the app settings so the server can run in the background.
+== Не удалось запустить сервер. Убедитесь, что вы предоставили разрешение на уведомления в настройках приложения, чтобы сервер мог работать в фоновом режиме.
+
+No demo with this filename exists
+== Демо с таким именем не существует
+
+Map size
+== Размер карты
+
+Show number of spectators
+== Показывать количество наблюдателей
+
+[Show name plates]
+None
+== Нет
+
+[Show name plates]
+Own
+== Свои
+
+[Show name plates]
+Others
+== Других
+
+[Show name plates]
+All
+== Всех
+
+Name plates offset
+== Смещение имён
+
+Show friend icon in name plates
+== Показывать иконку друга в именах
+
+Show client IDs on a separate line
+== Показывать ID клиента на отдельной линии
+
+Client IDs size
+== Размер ID клиента
+
+Show players' key presses
+== Показывать действия игроков
+
+[Show players' key presses]
+None
+== Нет
+
+[Show players' key presses]
+Own
+== Свои
+
+[Show players' key presses]
+Others
+== Других
+
+[Show players' key presses]
+All
+== Всех
+
+Preview dummy's name plate
+== Просмотр дамми
+
+[Graphics error]
+Out of VRAM. Try setting 'cl_skins_loaded_max' to a lower value or remove custom assets (skins, entities, etc.), especially those with high resolution.
+== Не хватает VRAM. Попробуйте установить 'cl_skins_loaded_max' на меньшее значение или удалить пользовательские файлы (скины, наложения и т. д.), особенно те, которые имеют высокое разрешение.
+
+This name cannot be used for files and folders
+== Это имя не может быть использовано для файлов и папок.
+
+This skin name cannot be used.
+== Это имя скина не может быть использовано.
+
+Skin could not be loaded due to an error. Check the local console for details.
+== Скин не мог быть загружен. Проверьте детали в локальной консоли.
+
+Skin could not be found.
+== Скин не найден.
+
+No skins match your filter criteria
+== Нет скинов, подходящих под ваш фильтр
+
+Preview player's name plate
+== Просмотр игрока
+
+Dragger Outline Color
+== Цвет обводки драггера
+
+Dragger Inner Color
+== Цвет драггера
+
+[Spectating]
+Following %d: %s
+== Наблюдение за %d: %s
+
+Loading map
+== Загрузка карты
+
+Error checking player name
+== Ошибка при проверке имени игрока
+
+Could not check for existing player with your name. Check your internet connection.
+== Не удалось проверить, существует ли игрок с вашим именем. Проверьте подключение к Интернету.
+
+Press Ctrl+Shift+G to disable debug graphs.
+== Нажмите Ctrl+Shift+G, чтобы отключить графики отладки.
+
+Server could not be started
+== Не удалось запустить сервер
+
+Could not get server list from master server
+== Не удалось получить список серверов от мастер-сервера
+
+[Demo playback]
+Live
+== В реальном времени
+
+[Demo playback]
+Go to Live
+== Перейти к реальному времени
+
+Save all changes before turning off the editor?
+== Сохранить все изменения перед выходом из редактора?
+
+Layout
+== Макет
+
+Visibility
+== Видимость
+
+Behavior
+== Поведение
+
+Delete button
+== Удалить кнопку
+
+Are you sure that you want to delete this button?
+== Вы уверены, что хотите удалить эту кнопку?
+
+Duplicate
+== Дублировать
+
+Please save your changes before duplicating a button.
+== Пожалуйста, сохраните изменения перед дублированием кнопки.
+
+No space for button
+== Нет места для кнопки
+
+There is not enough space available to place another button.
+== Недостаточно места для размещения другой кнопки.
+
+Deselect
+== Снять выделение
+
+You'll lose unsaved changes after deselecting.
+== Несохранённые изменения будут потеряны после снятия выделения.
+
+Width
+== Ширина
+
+Height
+== Высота
+
+Shape
+== Форма
+
+[Touch button shape]
+Rectangle
+== Прямоугольник
+
+[Touch button shape]
+Circle
+== Круг
+
+[Touch button label type]
+Plain
+== Обычный
+
+[Touch button label type]
+Localized
+== Локализованный
+
+[Touch button label type]
+Icon
+== Иконка
+
+Behavior type
+== Тип поведения
+
+[Touch button behavior]
+Bind
+== Привязка
+
+[Touch button behavior]
+Bind Toggle
+== Переключение привязки
+
+[Touch button behavior]
+Predefined
+== Предустановленное
+
+Command
+== Команда
+
+Label
+== Метка
+
+Label type
+== Тип метки
+
+Add command
+== Добавить команду
+
+Delete command
+== Удалить команду
+
+[Touch button visibility preview]
+Included
+== Включено
+
+[Touch button visibility preview]
+Excluded
+== Исключено
+
+[Touch button visibility preview]
+Ignore
+== Игнорировать
+
+New button
+== Новая кнопка
+
+Select button by touch
+== Выбрать кнопку касанием
+
+No buttons match your filter criteria
+== Нет кнопок, подходящих под ваш фильтр
+
+File
+== Файл
+
+Buttons
+== Кнопки
+
+Active color
+== Активный цвет
+
+Inactive color
+== Неактивный цвет
+
+Preview button visibility while the editor is active.
+== Предпросмотр отображения кнопки во время работы редактора.
+
+Show all buttons
+== Показать все кнопки
+
+Save all changes before switching selected button?
+== Сохранить все изменения перед переключением выбранной кнопки?
+
+Discard
+== Отменить
+
+There is not enough space available for the button. Check its visibilities and size.
+== Недостаточно места для кнопки. Проверьте её видимость и размер.
+
+Selected button not visible
+== Выбранная кнопка не видна
+
+The selected button is not visible. Do you want to deselect it or edit its visibility?
+== Выбранная кнопка не видна. Хотите снять выделение или изменить её видимость?
+
+Edit
+== Редактировать
+
+Width and height are required to be within the range from %d to %d.
+== Ширина и высота должны быть в диапазоне от %d до %d.
+
+Button position is outside of the screen.
+== Положение кнопки вне экрана.
+
+The selected button is overlapping with other buttons.
+== Выбранная кнопка перекрывает другие кнопки.
+
+Wrong button settings
+== Неправильные настройки кнопки
+
+[Touch button visibilities]
+Ingame
+== В игре
+
+[Touch button visibilities]
+Zoom Allowed
+== Разрешён зум
+
+[Touch button visibilities]
+Vote Active
+== Голосование активно
+
+[Touch button visibilities]
+Dummy Allowed
+== Дамми разрешён
+
+[Touch button visibilities]
+Dummy Connected
+== Дамми подключён
+
+[Touch button visibilities]
+Rcon Authed
+== Rcon авторизован
+
+[Touch button visibilities]
+Demo Player
+== Проигрыватель демо
+
+[Touch button visibilities]
+Extra Menu
+== Дополнительное меню
+
+[Predefined touch button behaviors]
+Ingame Menu
+== Меню в игре
+
+[Predefined touch button behaviors]
+Extra Menu
+== Дополнительное меню
+
+[Predefined touch button behaviors]
+Emoticon
+== Эмоция
+
+[Predefined touch button behaviors]
+Spectate
+== Наблюдать
+
+[Predefined touch button behaviors]
+Swap Action
+== Сменить действие
+
+[Predefined touch button behaviors]
+Use Action
+== Использовать действие
+
+[Predefined touch button behaviors]
+Joystick Action
+== Действие джойстика
+
+[Predefined touch button behaviors]
+Joystick Aim
+== Прицеливание джойстиком
+
+[Predefined touch button behaviors]
+Joystick Fire
+== Стрельба джойстиком
+
+[Predefined touch button behaviors]
+Joystick Hook
+== Крюк джойстиком
+
+Chat background color
+== Цвет фона
+
+Censor profanity
+== Фильтровать нецензурную лексику
+
+Download
+== Скачать
+
+Team save in progress. You'll be able to load with '/load %s'
+== Сохранение команды выполняется. Вы сможете загрузить с помощью команды '/load %s'
+
+Team save in progress. You'll be able to load with '/load %s' if save is successful or with '/load %s' if it fails
+== Сохранение команды выполняется. Вы сможете загрузить с помощью '/load %s', если сохранение прошло успешно, или с помощью '/load %s', если оно не удалось
+
+Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' to continue
+== Команда успешно сохранена пользователем %s. Соединение с базой данных не удалось, используется сгенерированный код сохранения, чтобы избежать конфликтов. Используйте '/load %s' для продолжения
+
+Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' on %s to continue
+== Команда успешно сохранена пользователем %s. Соединение с базой данных не удалось, используется сгенерированный код сохранения, чтобы избежать конфликтов. Используйте '/load %s' на %s для продолжения
+
+Save failed!
+== Сохранение не удалось!
+
+[Important alert message]
+Press Esc or Tab to dismiss…
+== Нажмите Esc или Tab, чтобы закрыть…
+
+Server alert
+== Серверное предупреждение
+
+Moderator alert
+== Предупреждение модератора
+
+You will be disconnected from the server.
+== Вы будете отключены от сервера.
+
+Are you sure that you want to disconnect and play this demo?
+== Вы уверены, что хотите отключиться и запустить демо?
+
+Show background quads
+== Показать фоновые квады
+
+Scoreboard cursor
+== Курсор табло
+
+Add friend
+== Добавить в друзья
+
+Unmute
+== Разглушить
+
+Mute
+== Заглушить
+
+Unmute emoticons
+== Включить эмоции
+
+Mute emoticons
+== Выключить эмоции
+
+There's an unsaved change in the touch controls editor, you might want to save it.
+== В настройках сенсорного управления есть несохраненные изменения, возможно, вы хотите их сохранить.
+
+Info
+== Инфо
+
+Preview visibilities
+== Предпросмотр отображения
+
+Joining Tutorial server
+== Подключение к обучающему серверу
+
+There are no Tutorial servers available
+== Обучающие сервера недоступны
+
+Retrying…
+== Повторная попытка…
+
+Error joining Tutorial server
+== Ошибка подключения к обучающему серверу
+
+Could not find a Tutorial server. Check your internet connection.
+== Не удалось найти обучающий сервер. Проверьте подключение к интернету.
+
+You're playing on a local server because no online Tutorial server could be found.\n\nYour record will only be saved locally.
+== Вы играете на локальном сервере, так как онлайн-обучающий сервер не найден.\n\nВаш рекорд будет сохранён только локально.
+
+Could not find online Tutorial server.\nStarting and connecting to local server…
+== Не удалось найти онлайн-обучающий сервер.\nЗапуск и подключение к локальному серверу…
+
+Waiting for local server to stop…
+== Ожидание остановки локального сервера…
+
+Waiting for local server to start…
+== Ожидание запуска локального сервера…
+
+Start and connect to local server
+== Запустить и подключиться к локальному серверу
+
+Error loading communities
+== Ошибка загрузки сообществ
+
+Click to remove this community from your favorites.
+== Нажмите, чтобы удалить это сообщество из избранного.
+
+Click to add this community to your favorites.
+== Нажмите, чтобы добавить это сообщество в избранное.
+
+Add clan
+== Добавить клан
+
+Button browser
+== Браузер кнопок
+
+You can select buttons directly in the list below, or long press on a touch button on the screen to select it. You can also move and resize buttons by touch.
+== Вы можете выбирать кнопки прямо в списке ниже или долго нажимать на кнопку на экране, чтобы выбрать её. Также можно перемещать и изменять размер кнопок с помощью сенсорного управления.
+
+You can manage your touch controls settings on this page. Only changes that are saved will be available after restarting the client. You can share your touch controls with others by exporting them to the clipboard.\n\nYou can find more detailed information about the touch controls on the DDNet Wiki.
+== На этой странице вы можете управлять настройками сенсорного управления. Только сохранённые изменения будут доступны после перезапуска клиента. Вы можете поделиться своими настройками сенсорного управления с другими, экспортировав их в буфер обмена. \n\nБолее подробную информацию о сенсорном управлении вы можете найти на DDNet Wiki.
+
+Open DDNet Wiki
+== Открыть DDNet Wiki
+
+Buttons with this behavior execute console commands like regular key binds.
+== Кнопки с этим поведением выполняют консольные команды так же, как обычные клавиши.
+
+Buttons with this behavior cycle between executing one of two or more specified commands.
+== Кнопки с этим поведением последовательно выполняют одну из двух или более заданных команд.
+
+Buttons with this behavior execute some predefined actions.
+== Кнопки с этим поведением выполняют заранее определённые действия.
+
+Opens the ingame menu immediately when released.
+== Немедленно открывает внутриигровое меню при отпускании.
+
+The extra menu button which toggles visibility of buttons with "Extra Menu" visibilities. Also opens the ingame menu on long press.
+== Дополнительная кнопка меню, которая переключает видимость кнопок с настройкой "Доп. меню". Также открывает внутриигровое меню при долгом нажатии.
+
+Opens the emoticon selector (this does not work with binds).
+== Открывает выбор эмодзи (не работает с биндами).
+
+Opens the spectator menu (this does not work with binds).
+== Открывает меню наблюдателя (не работает с биндами).
+
+Swaps the active action (fire and hook) for direct touch input and virtual joysticks.
+== Меняет активное действие (стрельба и крюк) для прямого сенсорного управления и виртуальных джойстиков.
+
+Uses the active action with the current aiming position.
+== Выполняет активное действие в направлении текущей прицельной позиции.
+
+Virtual joystick which uses the active action.
+== Виртуальный джойстик, использующий активное действие.
+
+Virtual joystick which only aims without using an action.
+== Виртуальный джойстик, который целится без выполнения действия.
+
+Virtual joystick which always uses fire.
+== Виртуальный джойстик, который всегда выполняет выстрел.
+
+Virtual joystick which always uses hook.
+== Виртуальный джойстик, который всегда использует крюк.
+
+Player is ingame, i.e. not spectating.
+== Игрок находится в игре, т.е. не наблюдает.
+
+Zoom is allowed on this server.
+== Масштабирование разрешено на этом сервере.
+
+A vote is currently active.
+== В данный момент идёт голосование.
+
+Dummy is allowed on this server.
+== Использование дамми разрешено на этом сервере.
+
+Dummy is currently connected.
+== Дамми сейчас подключён.
+
+Player is currently authed in rcon.
+== Игрок в данный момент авторизован в rcon.
+
+Demo player is currently active.
+== Воспроизведение демо сейчас активно.
+
+The extra menu with the given number is activated.
+== Дополнительное меню с указанным номером активно.
+
+Update Rate
+== Частота обновления
+
+Save power by lowering update rate (higher input latency)
+== Экономия энергии за счёт снижения частоты обновления (увеличивается задержка ввода)
+
+Colors of the hook collision line:
+== Цвета линии столкновения крюка:
+
+[Hook collision line color]
+When nothing is hookable
+== Когда нет за что зацепиться
+
+[Hook collision line color]
+When something is hookable
+== Когда есть за что зацепиться
+
+[Hook collision line color]
+When a Tee is hookable
+== Когда можно зацепить Тии
+
+[Hook collision line color]
+Hook collision line tip
+== Кончик линии столкновения крюка
+
+Refresh the demo list
+== Обновить список демо
+
+Open the selected folder
+== Открыть выбранную папку
+
+Play the selected demo
+== Воспроизвести выбранную демо
+
+Prediction margin
+== Погрешность предсказания
+
+Predict events (experimental)
+== Предсказывать события (экспериментально)
+
+[AntiPing: predict other players]
+Off
+== Выключен
+
+[AntiPing: predict other players]
+All
+== Все
+
+Hold Shift to be more precise.
+== Зажмите Shift для большей точности.
+
+Dummy is not connected
+== Дамми не подключён
+
+[Important alert message]
+Tap to dismiss…
+== Нажмите, чтобы закрыть…
+
+Initializing layers
+== Инициализация слоёв
+
+[Direct touch input]
+Relative aim
+== Относительное прицеливание
+
+[Predefined touch button behaviors]
+Joystick Relative Aim
+== Относительное прицеливание на джойстике
+
+Virtual joystick which only aims and moves the mouse pointer relatively.
+== 
+
+Credits
+== Авторы
+
+Teleport to cursor
+== Телепортация к курсору
+
+Teleport dummy to cursor
+== Телепортация дамми к курсору
+
+Practice
+== Режим практики
+
+[AntiPing: predict other players]
+Interact
+== Взаимодействие
+
+Always predict frozen players
+== Всегда предсказывать игроков во фризе
+
+No country flags match your filter criteria
+== Ни один флаг страны не подходит критериям ваших фильтров
+
+Join
+== Присоединиться
+
+not bound
+== 
+
+Show cursor
+== Показать курсор
+
+##### spec client: display labels (stable English IDs are kept in code) #####
+
+[spec client]
+Functions
+== Функции
+
+[spec client]
+Visuals
+== Оформление
+
+[spec client]
+Settings
+== Настройки
+
+[spec client]
+Pathfinder
+== Поиск пути
+
+[spec client]
+Real-Time Pathfinder
+== Поиск пути онлайн
+
+[spec client]
+Code Execution (Lua)
+== Скрипты Lua
+
+[spec client]
+Dummy Manager
+== Менеджер дамми
+
+[spec client]
+Binds
+== Клавиши
+
+[spec client]
+Info
+== Информация
+
+[spec client]
+Search
+== Поиск
+
+[spec client]
+Language
+== Язык
+
+[spec client]
+ClickGUI
+== Меню
+
+[spec client]
+ClickGUI Settings
+== Настройки меню
+
+[spec client]
+ClickGUI Theme
+== Тема меню
+
+[spec client]
+ClickGUI Scale
+== Масштаб меню
+
+[spec client]
+ClickGUI Editor
+== Редактор меню
+
+[spec client]
+Client
+== Клиент
+
+[spec client]
+Client Folder
+== Папка клиента
+
+[spec client]
+spec client Logo
+== Значок spec client
+
+[spec client]
+spec client Icon on Nameplates
+== Значок у имён
+
+[spec client]
+Visual Settings
+== Внешний вид
+
+[spec client]
+Main Settings
+== Основные настройки
+
+[spec client]
+Main Color
+== Цвет акцента
+
+[spec client]
+Panel Color
+== Цвет панели
+
+[spec client]
+Force Main Color
+== Единый цвет акцента
+
+[spec client]
+Force Color
+== Принудительный цвет
+
+[spec client]
+Rainbow Main Color
+== Радужный акцент
+
+[spec client]
+Rainbow
+== Радуга
+
+[spec client]
+Gradient
+== Градиент
+
+[spec client]
+Alpha Gradient
+== Градиент прозрачности
+
+[spec client]
+Custom colors
+== Свои цвета
+
+[spec client]
+Color
+== Цвет
+
+[spec client]
+Colors
+== Цвета
+
+[spec client]
+Opacity
+== Непрозрачность
+
+[spec client]
+BG Blackout
+== Затемнение фона
+
+[spec client]
+BG Blur
+== Размытие фона
+
+[spec client]
+Blur Radius
+== Радиус размытия
+
+[spec client]
+Panels Size
+== Размер панелей
+
+[spec client]
+Panels Start
+== Положение панелей
+
+[spec client]
+Panels Indentation
+== Отступы панелей
+
+[spec client]
+Indentation
+== Отступ
+
+[spec client]
+Drag-To-Sort
+== Порядок перетаскиванием
+
+[spec client]
+Toggle Style
+== Вид переключателя
+
+[spec client]
+Show ToolTips
+== Подсказки
+
+[spec client]
+Custom
+== Своя
+
+[spec client]
+Light
+== Светлая
+
+[spec client]
+Transparent
+== Прозрачная
+
+[spec client]
+spec client (Default)
+== spec client (основная)
+
+[spec client]
+Black
+== Чёрная
+
+[spec client]
+White
+== Белая
+
+[spec client]
+Gray
+== Серая
+
+[spec client]
+Cross
+== Крестик
+
+[spec client]
+Check
+== Галочка
+
+[spec client]
+Fill
+== Заливка
+
+[spec client]
+Switch
+== Переключить
+
+[spec client]
+Aim
+== Прицел
+
+[spec client]
+AimBot
+== Аимбот
+
+[spec client]
+Aim Assist
+== Помощь в прицеливании
+
+[spec client]
+Aim mode
+== Режим прицела
+
+[spec client]
+AimBot FOV Radius
+== Угол и радиус аима
+
+[spec client]
+AimBot Show Toggles
+== Отображение аима
+
+[spec client]
+TriggerBot
+== Триггербот
+
+[spec client]
+TriggerBot FOV Radius
+== Угол и радиус триггера
+
+[spec client]
+TriggerBot Show Toggles
+== Отображение триггера
+
+[spec client]
+Trigger
+== Триггер
+
+[spec client]
+Trigger Ticks
+== Тики триггера
+
+[spec client]
+Trigger radius
+== Радиус триггера
+
+[spec client]
+Show FOV
+== Показывать угол
+
+[spec client]
+Show Radius
+== Показывать радиус
+
+[spec client]
+Raycast For Show
+== Проверять видимость
+
+[spec client]
+Radius
+== Радиус
+
+[spec client]
+Radius Filter
+== Фильтр по радиусу
+
+[spec client]
+Vertical Filter
+== Фильтр по высоте
+
+[spec client]
+Angles
+== Углы
+
+[spec client]
+Angles | FOV
+== Углы | Обзор
+
+[spec client]
+Silent
+== Скрытый прицел
+
+[spec client]
+Safe Tracking
+== Безопасное слежение
+
+[spec client]
+Fake Aim
+== Ложный прицел
+
+[spec client]
+Smart aim
+== Умный прицел
+
+[spec client]
+Mirror aim X
+== Зеркальный прицел X
+
+[spec client]
+Mirror aim Y
+== Зеркальный прицел Y
+
+[spec client]
+Mirror direction
+== Зеркальное движение
+
+[spec client]
+Prediction Ticks
+== Тики прогноза
+
+[spec client]
+Prediction Time
+== Время прогноза
+
+[spec client]
+Predict
+== Прогноз
+
+[spec client]
+Simulation
+== Симуляция
+
+[spec client]
+Simulate Players
+== Симуляция игроков
+
+[spec client]
+Bot Functions
+== Функции ботов
+
+[spec client]
+Dummy Functions
+== Функции дамми
+
+[spec client]
+Helpers
+== Помощники
+
+[spec client]
+Bodyguard
+== Телохранитель
+
+[spec client]
+AledBot
+== Бот спасения
+
+[spec client]
+BalanceBot
+== Бот равновесия
+
+[spec client]
+BonkBot
+== Бот преследования
+
+[spec client]
+Bot
+== Бот
+
+[spec client]
+Bot on active player
+== Бот на активном игроке
+
+[spec client]
+Auto Main
+== Автовыбор главного
+
+[spec client]
+Main
+== Главный
+
+[spec client]
+Main ID
+== ID главного
+
+[spec client]
+All Rescue
+== Спасать всех
+
+[spec client]
+All Target
+== Все — цели
+
+[spec client]
+Rescue
+== Спасение
+
+[spec client]
+Rescue IDs
+== ID для спасения
+
+[spec client]
+Rescue teammates
+== Спасать союзников
+
+[spec client]
+Target IDs
+== ID целей
+
+[spec client]
+Targets IDs
+== ID целей
+
+[spec client]
+Target ID
+== ID цели
+
+[spec client]
+Target mode
+== Выбор цели
+
+[spec client]
+Targets
+== Цели
+
+[spec client]
+Guard IDs
+== ID для охраны
+
+[spec client]
+Guard zone
+== Зона охраны
+
+[spec client]
+Block zone
+== Зона блока
+
+[spec client]
+Zone radius
+== Радиус зоны
+
+[spec client]
+Spawn
+== Спавн
+
+[spec client]
+Set here
+== Задать здесь
+
+[spec client]
+Auto point
+== Автоточка
+
+[spec client]
+Learn routes
+== Запоминать маршруты
+
+[spec client]
+Use weapons
+== Использовать оружие
+
+[spec client]
+Auto kill in freeze
+== Автокилл во фризе
+
+[spec client]
+Freeze kill delay
+== Задержка автокилла
+
+[spec client]
+Kill on fall
+== Килл при падении
+
+[spec client]
+Chase through freeze
+== Погоня через фриз
+
+[spec client]
+Avoid Freeze
+== Избегать фриза
+
+[spec client]
+Off while freeze
+== Выключать во фризе
+
+[spec client]
+FNG Freeze
+== Фриз FNG
+
+[spec client]
+Freeze
+== Фриз
+
+[spec client]
+Freeze | Teleport
+== Фриз | Телепорт
+
+[spec client]
+Unfreeze
+== Разморозка
+
+[spec client]
+Unfreeze Ticks
+== Тики разморозки
+
+[spec client]
+Laser Unfreeze
+== Разморозка лазером
+
+[spec client]
+Laser unfreeze
+== Разморозка лазером
+
+[spec client]
+Auto laser
+== Автолазер
+
+[spec client]
+Auto Aim
+== Автоприцел
+
+[spec client]
+Auto Fire
+== Автоогонь
+
+[spec client]
+Auto Switch Weapon
+== Автосмена оружия
+
+[spec client]
+Auto Team
+== Автовход в команду
+
+[spec client]
+Team
+== Команда
+
+[spec client]
+Preferred team
+== Нужная команда
+
+[spec client]
+DDrace Team
+== Команда DDRace
+
+[spec client]
+Friend
+== Друг
+
+[spec client]
+Clanmate
+== Соклановец
+
+[spec client]
+Behaviour
+== Поведение
+
+[spec client]
+Aggressive
+== Агрессивно
+
+[spec client]
+Priority
+== Приоритет
+
+[spec client]
+Dists:
+== Дистанции:
+
+[spec client]
+Fire Dist
+== Дальность удара
+
+[spec client]
+Hook Dist
+== Дальность крюка
+
+[spec client]
+Rescue Dist
+== Радиус спасения
+
+[spec client]
+Target Dist
+== Радиус целей
+
+[spec client]
+Main Dist
+== Радиус главного
+
+[spec client]
+Stand Dist
+== Дистанция ожидания
+
+[spec client]
+MStand Dist
+== Отступ от главного
+
+[spec client]
+Stand Radius
+== Радиус ожидания
+
+[spec client]
+Distance from center
+== Отступ от центра
+
+[spec client]
+Center snap
+== Возврат в центр
+
+[spec client]
+Preserve input
+== Сохранять управление
+
+[spec client]
+Grounded only
+== Только на земле
+
+[spec client]
+Quick Stop
+== Быстрая остановка
+
+[spec client]
+Anti Afk
+== Анти-АФК
+
+[spec client]
+Afk Protection
+== Защита от АФК
+
+[spec client]
+Admin Alarm
+== Оповещение об админах
+
+[spec client]
+Admin level
+== Уровень админа
+
+[spec client]
+Dummy
+== Дамми
+
+[spec client]
+Dummies
+== Дамми
+
+[spec client]
+Dummy ID
+== ID дамми
+
+[spec client]
+Dummy IDs
+== ID дамми
+
+[spec client]
+Dummy mode
+== Режим дамми
+
+[spec client]
+Dummy Profiles
+== Профили дамми
+
+[spec client]
+Dummy Tee
+== Скин дамми
+
+[spec client]
+Apply Dummies
+== Применить к дамми
+
+[spec client]
+Connect Dummy
+== Подключить дамми
+
+[spec client]
+Connect
+== Подключить
+
+[spec client]
+Disconnect
+== Отключить
+
+[spec client]
+Reconnect (Apply)
+== Переподключить
+
+[spec client]
+Proxy manager
+== Менеджер прокси
+
+[spec client]
+Auto Pathfind Dummies
+== Автопуть дамми
+
+[spec client]
+Auto Sync Dummies
+== Синхронизация дамми
+
+[spec client]
+Use Dummies Mode
+== Режим дамми
+
+[spec client]
+Sort Target Dummy
+== Порядок целей дамми
+
+[spec client]
+Smart Dummy Switch
+== Умная смена дамми
+
+[spec client]
+Switch to Main
+== Перейти к главному
+
+[spec client]
+Fix Dummy Hammer
+== Исправить хаммер дамми
+
+[spec client]
+Player Copy Moves
+== Копирование движений
+
+[spec client]
+Smart Copy Moves
+== Умное копирование
+
+[spec client]
+Copy Moves Filter
+== Фильтры копирования
+
+[spec client]
+Copy Moves Latency
+== Задержка копирования
+
+[spec client]
+Filter: Aim
+== Фильтр: прицел
+
+[spec client]
+Filter: Direction
+== Фильтр: направление
+
+[spec client]
+Filter: Fire
+== Фильтр: огонь
+
+[spec client]
+Filter: Hook
+== Фильтр: крюк
+
+[spec client]
+Filter: Jump
+== Фильтр: прыжок
+
+[spec client]
+Filter: Weapon
+== Фильтр: оружие
+
+[spec client]
+Show Copy Message
+== Сообщать о копировании
+
+[spec client]
+Tee
+== Персонаж
+
+[spec client]
+Tee Color
+== Цвет тела
+
+[spec client]
+Legs Color
+== Цвет ног
+
+[spec client]
+Custom Color Tee
+== Свой цвет тела
+
+[spec client]
+Custom Color Legs
+== Свой цвет ног
+
+[spec client]
+Skin ID
+== ID скина
+
+[spec client]
+Hide Chat Bubble
+== Скрыть облако чата
+
+[spec client]
+Hide particles
+== Скрыть частицы
+
+[spec client]
+Hitboxes
+== Хитбоксы
+
+[spec client]
+Hitbox Style
+== Вид хитбоксов
+
+[spec client]
+Show Server-Side Aim
+== Серверный прицел
+
+[spec client]
+Trajectory
+== Траектория
+
+[spec client]
+Show Path
+== Показывать путь
+
+[spec client]
+Show Previous Path
+== Предыдущий путь
+
+[spec client]
+Show Branches
+== Показывать ветви
+
+[spec client]
+Show branches
+== Показывать ветви
+
+[spec client]
+Show Field
+== Показывать поле
+
+[spec client]
+Show field
+== Показывать поле
+
+[spec client]
+Show Hooks
+== Показывать крюки
+
+[spec client]
+Show hooks
+== Показывать крюки
+
+[spec client]
+Show Speed
+== Показывать скорость
+
+[spec client]
+Show speed
+== Показывать скорость
+
+[spec client]
+Show for me
+== Для себя
+
+[spec client]
+Show for current
+== Для активного
+
+[spec client]
+Show for others
+== Для остальных
+
+[spec client]
+Show for other players
+== Для других игроков
+
+[spec client]
+Show attempt
+== Показывать попытку
+
+[spec client]
+Show Time
+== Показывать время
+
+[spec client]
+Show Time Work
+== Время работы
+
+[spec client]
+Show FPS
+== Показывать FPS
+
+[spec client]
+Show Usage
+== Показывать нагрузку
+
+[spec client]
+Show
+== Показывать
+
+[spec client]
+Show Mode
+== Режим отображения
+
+[spec client]
+Visibility
+== Видимость
+
+[spec client]
+Line Rendering
+== Отрисовка линий
+
+[spec client]
+Line color
+== Цвет линии
+
+[spec client]
+Line size
+== Толщина линии
+
+[spec client]
+Box
+== Рамка
+
+[spec client]
+Box Style
+== Вид рамки
+
+[spec client]
+Box Speed
+== Скорость рамки
+
+[spec client]
+X Box scale
+== Масштаб рамки X
+
+[spec client]
+Y Box scale
+== Масштаб рамки Y
+
+[spec client]
+Pointer
+== Указатель
+
+[spec client]
+Pointer Style
+== Вид указателя
+
+[spec client]
+Pointer Speed
+== Скорость указателя
+
+[spec client]
+Array
+== Панели HUD
+
+[spec client]
+ArrayList
+== Список функций
+
+[spec client]
+ArrayInfo
+== Панель информации
+
+[spec client]
+ArrayPlayer
+== Панель игрока
+
+[spec client]
+ArrayAgent
+== ИИ-ассистент
+
+[spec client]
+ArrayList Size
+== Масштаб списка
+
+[spec client]
+ArrayInfo Size
+== Масштаб информации
+
+[spec client]
+ArrayPlayer Size
+== Масштаб игрока
+
+[spec client]
+Width ArrayPlayer
+== Ширина панели игрока
+
+[spec client]
+Height ArrayPlayer
+== Высота панели игрока
+
+[spec client]
+Watermark
+== Подпись
+
+[spec client]
+Session Time
+== Время сеанса
+
+[spec client]
+Game Editor
+== Редактор в игре
+
+[spec client]
+Editor
+== Редактор
+
+[spec client]
+Open Editor
+== Открыть редактор
+
+[spec client]
+Edit Mode
+== Режим редактирования
+
+[spec client]
+Dynamic Scale
+== Изменяемый размер
+
+[spec client]
+Dynamic scale (Beta)
+== Размер мышью (бета)
+
+[spec client]
+Size
+== Размер
+
+[spec client]
+Width
+== Ширина
+
+[spec client]
+Height
+== Высота
+
+[spec client]
+X Anchor
+== Привязка X
+
+[spec client]
+Y Anchor
+== Привязка Y
+
+[spec client]
+Style
+== Стиль
+
+[spec client]
+Type
+== Тип
+
+[spec client]
+Subtype
+== Подтип
+
+[spec client]
+Sprite
+== Спрайт
+
+[spec client]
+Entity
+== Объект
+
+[spec client]
+Entity ID
+== ID объекта
+
+[spec client]
+Weapon
+== Оружие
+
+[spec client]
+Weapon ID
+== ID оружия
+
+[spec client]
+Laser Reach
+== Дальность лазера
+
+[spec client]
+Laser Type
+== Тип лазера
+
+[spec client]
+Hook Strength
+== Сила крюка
+
+[spec client]
+Dragger Strength
+== Сила притягивания
+
+[spec client]
+Door Length
+== Длина двери
+
+[spec client]
+Lifespan
+== Время жизни
+
+[spec client]
+Most bounces
+== Макс. отскоков
+
+[spec client]
+Explosive
+== Взрывной
+
+[spec client]
+Auto
+== Авто
+
+[spec client]
+Auto fly
+== Автополёт
+
+[spec client]
+Auto Triple Fly
+== Тройной полёт
+
+[spec client]
+Fly Ride
+== Полёт
+
+[spec client]
+Hook Ride (Beta)
+== Полёт на крюке (бета)
+
+[spec client]
+Jet Ride (Beta)
+== Джетпак (бета)
+
+[spec client]
+Ride
+== Полёт
+
+[spec client]
+Moonwalk
+== Лунная походка
+
+[spec client]
+Spin Bot
+== Вращение
+
+[spec client]
+Spin Radius
+== Радиус вращения
+
+[spec client]
+Spin Speed
+== Скорость вращения
+
+[spec client]
+Fun
+== Развлечения
+
+[spec client]
+Emote Spam
+== Спам эмоциями
+
+[spec client]
+Interval
+== Интервал
+
+[spec client]
+Every ms
+== Интервал, мс
+
+[spec client]
+Delay
+== Задержка
+
+[spec client]
+Speed
+== Скорость
+
+[spec client]
+Smooth Speed
+== Плавность
+
+[spec client]
+Step
+== Шаг
+
+[spec client]
+Mode
+== Режим
+
+[spec client]
+Action
+== Действие
+
+[spec client]
+Actions
+== Действия
+
+[spec client]
+Move
+== Движение
+
+[spec client]
+Direction
+== Направление
+
+[spec client]
+Track Point
+== Точка слежения
+
+[spec client]
+Current dir ticks
+== Тики направления
+
+[spec client]
+Pathfinding
+== Поиск пути
+
+[spec client]
+Freedom Path
+== Свободный путь
+
+[spec client]
+Tunnel
+== Туннель
+
+[spec client]
+Tunnel size
+== Размер туннеля
+
+[spec client]
+Generate tunnel
+== Создать туннель
+
+[spec client]
+Reconstruct
+== Восстановить
+
+[spec client]
+Effort
+== Усилие поиска
+
+[spec client]
+Performance
+== Производительность
+
+[spec client]
+Performance / Threads
+== Скорость / Потоки
+
+[spec client]
+Threads
+== Потоки
+
+[spec client]
+Future Buffer Limit
+== Буфер прогноза
+
+[spec client]
+Rewind Ticks
+== Тики перемотки
+
+[spec client]
+PF Memory
+== Память поиска
+
+[spec client]
+PF Nodes
+== Узлы поиска
+
+[spec client]
+PF Progress
+== Ход поиска
+
+[spec client]
+PF Time
+== Время поиска
+
+[spec client]
+RT Memory
+== Память онлайн-поиска
+
+[spec client]
+RT Nodes
+== Узлы онлайн-поиска
+
+[spec client]
+RT Progress
+== Ход онлайн-поиска
+
+[spec client]
+RT Time
+== Время онлайн-поиска
+
+[spec client]
+Playground
+== Площадка TAS
+
+[spec client]
+Playground Settings
+== Настройки площадки
+
+[spec client]
+Reset Playground
+== Сбросить площадку
+
+[spec client]
+TAS Play
+== Воспроизведение TAS
+
+[spec client]
+TAS Record
+== Запись TAS
+
+[spec client]
+TAS Pause
+== Пауза TAS
+
+[spec client]
+TAS Rewind
+== TAS назад
+
+[spec client]
+TAS Forward
+== TAS вперёд
+
+[spec client]
+TAS Fake Aim
+== Ложный прицел TAS
+
+[spec client]
+Record
+== Запись
+
+[spec client]
+Play
+== Играть
+
+[spec client]
+Pause
+== Пауза
+
+[spec client]
+Stop
+== Стоп
+
+[spec client]
+Forward
+== Вперёд
+
+[spec client]
+Rewind
+== Назад
+
+[spec client]
+Back 25
+== Назад на 25
+
+[spec client]
+Reset Record
+== Сбросить запись
+
+[spec client]
+Auto Rewind/Forward
+== Автоперемотка
+
+[spec client]
+Timeline Tick
+== Тик на шкале
+
+[spec client]
+Start/End Pos
+== Начало / Конец
+
+[spec client]
+Start Test
+== Начать тест
+
+[spec client]
+Stop Test
+== Остановить тест
+
+[spec client]
+Finish Test
+== Завершить тест
+
+[spec client]
+Tests
+== Тесты
+
+[spec client]
+Test Controls
+== Управление тестом
+
+[spec client]
+Perfomance Test
+== Тест скорости
+
+[spec client]
+Render Test
+== Тест отрисовки
+
+[spec client]
+Server Test
+== Тест сервера
+
+[spec client]
+Frame Time
+== Время кадра
+
+[spec client]
+Server TPS
+== Тики сервера
+
+[spec client]
+Optimizations
+== Оптимизация
+
+[spec client]
+Experimental Renderer
+== Эксперим. рендер
+
+[spec client]
+Renderer Restart
+== Перезапуск рендера
+
+[spec client]
+Restart Client
+== Перезапустить клиент
+
+[spec client]
+Anti-Aliasing
+== Сглаживание
+
+[spec client]
+Fast Input
+== Быстрый ввод
+
+[spec client]
+Network
+== Сеть
+
+[spec client]
+Network Buffer
+== Сетевой буфер
+
+[spec client]
+Latency
+== Задержка
+
+[spec client]
+Latency (ms)
+== Задержка, мс
+
+[spec client]
+Custom latency
+== Своя задержка
+
+[spec client]
+Jitter
+== Джиттер
+
+[spec client]
+Pkg Loss
+== Потеря пакетов
+
+[spec client]
+Pkg/s
+== Пакетов/с
+
+[spec client]
+Snapshots/s
+== Снапшотов/с
+
+[spec client]
+Mb/s
+== Мбит/с
+
+[spec client]
+Ping
+== Пинг
+
+[spec client]
+Usage
+== Нагрузка
+
+[spec client]
+Others
+== Прочее
+
+[spec client]
+Misc
+== Разное
+
+[spec client]
+Debug
+== Отладка
+
+[spec client]
+Game
+== Игра
+
+[spec client]
+Map
+== Карта
+
+[spec client]
+Map Settings
+== Настройки карты
+
+[spec client]
+Tiles
+== Тайлы
+
+[spec client]
+Tile
+== Тайл
+
+[spec client]
+Tile ID
+== ID тайла
+
+[spec client]
+Tile Number
+== Номер тайла
+
+[spec client]
+Tee tile
+== Тайл персонажа
+
+[spec client]
+Tee trigger
+== Триггер персонажа
+
+[spec client]
+Layer
+== Слой
+
+[spec client]
+Editor Finish Tiles
+== Тайлы финиша
+
+[spec client]
+Editor Forbidden Tiles
+== Запрещённые тайлы
+
+[spec client]
+Multi-draw Tiles
+== Пакетная отрисовка
+
+[spec client]
+Practice
+== Практика
+
+[spec client]
+Practice Particles
+== Частицы в практике
+
+[spec client]
+Spawner
+== Спавнер
+
+[spec client]
+Pickup Type
+== Тип предмета
+
+[spec client]
+Loop Spawn Delay
+== Интервал спавна
+
+[spec client]
+Speedup Angle
+== Угол ускорителя
+
+[spec client]
+Speedup Force
+== Сила ускорителя
+
+[spec client]
+Speedup Max Speed
+== Макс. скорость
+
+[spec client]
+Teleport
+== Телепорт
+
+[spec client]
+Snap Coordinates
+== Привязать координаты
+
+[spec client]
+Coordinates Mode
+== Режим координат
+
+[spec client]
+PrevPos X
+== Предыдущая X
+
+[spec client]
+PrevPos Y
+== Предыдущая Y
+
+[spec client]
+Vel X
+== Скорость X
+
+[spec client]
+Vel Y
+== Скорость Y
+
+[spec client]
+Exploits
+== Эксплойты
+
+[spec client]
+.map Exploit
+== Эксплойт .map
+
+[spec client]
+Inject
+== Внедрить
+
+[spec client]
+Bypass Asset Lock
+== Обход блокировки ресурсов
+
+[spec client]
+Bypass Zoom Lock
+== Обход блокировки зума
+
+[spec client]
+Extra NETMSGs
+== Доп. сетевые сообщения
+
+[spec client]
+Spoof
+== Подмена
+
+[spec client]
+Spoofer
+== Подмена клиента
+
+[spec client]
+Spoofed
+== Подменённые данные
+
+[spec client]
+Spoof Zoom
+== Подмена зума
+
+[spec client]
+Spoof Spectate
+== Подмена наблюдения
+
+[spec client]
+Fake Zoom
+== Ложный зум
+
+[spec client]
+Fake Follow ID
+== Ложный ID наблюдения
+
+[spec client]
+Fake spectate X
+== Ложная координата X
+
+[spec client]
+Fake spectate Y
+== Ложная координата Y
+
+[spec client]
+Custom client name
+== Своё имя клиента
+
+[spec client]
+Client preset
+== Шаблон клиента
+
+[spec client]
+Client version
+== Версия клиента
+
+[spec client]
+Version ID
+== ID версии
+
+[spec client]
+Git hash
+== Хеш Git
+
+[spec client]
+Git hash value
+== Значение хеша Git
+
+[spec client]
+IRC Version
+== Версия IRC
+
+[spec client]
+Reveal Join
+== Объявлять при входе
+
+[spec client]
+Reveal Join Method
+== Способ объявления
+
+[spec client]
+Encode Chat
+== Кодировать чат
+
+[spec client]
+Encode Chat Method
+== Способ кодирования
+
+[spec client]
+Visible Payload
+== Видимые данные
+
+[spec client]
+Show In ServerBrowser
+== В списке серверов
+
+[spec client]
+Use silent channel AB
+== Тихий канал AB
+
+[spec client]
+Use {n} for nickname
+== {n} — имя игрока
+
+[spec client]
+Chat
+== Чат
+
+[spec client]
+Virtual Chat
+== Виртуальный чат
+
+[spec client]
+Virtual RCON
+== Виртуальный RCON
+
+[spec client]
+Message
+== Сообщение
+
+[spec client]
+Command
+== Команда
+
+[spec client]
+RCON Command
+== Команда RCON
+
+[spec client]
+Send Command (Beta)
+== Отправить команду (бета)
+
+[spec client]
+Send
+== Отправить
+
+[spec client]
+Auto Verify
+== Автопроверка
+
+[spec client]
+Auto Vote
+== Автоголосование
+
+[spec client]
+Auto Vote Kick
+== Автокик голосованием
+
+[spec client]
+Vote
+== Голосование
+
+[spec client]
+Reason
+== Причина
+
+[spec client]
+Kick Ticks
+== Тики до кика
+
+[spec client]
+Check Ticks
+== Тики проверки
+
+[spec client]
+Check Ticks | Kick Ticks
+== Проверка | Кик
+
+[spec client]
+Join
+== Войти
+
+[spec client]
+Spectate
+== Наблюдать
+
+[spec client]
+Kill
+== Килл
+
+[spec client]
+Kill All
+== Килл всех
+
+[spec client]
+Deaths
+== Смерти
+
+[spec client]
+Deaths | Unfreeze
+== Смерти | Разморозки
+
+[spec client]
+Name
+== Имя
+
+[spec client]
+Nickname
+== Ник
+
+[spec client]
+Clan
+== Клан
+
+[spec client]
+Open Main Profile
+== Профиль главного
+
+[spec client]
+Open Main Tee
+== Скин главного
+
+[spec client]
+Open Targets Profile
+== Профили целей
+
+[spec client]
+Open Targets Tee
+== Скины целей
+
+[spec client]
+Open All Profile
+== Все профили
+
+[spec client]
+Open All Tee
+== Все скины
+
+[spec client]
+Search parameters
+== Параметры поиска
+
+[spec client]
+Case Sensitive
+== Учитывать регистр
+
+[spec client]
+Whole Word
+== Слово целиком
+
+[spec client]
+Use Regex
+== Регулярное выражение
+
+[spec client]
+Fuzzy Match
+== Нечёткий поиск
+
+[spec client]
+Sort Type
+== Сортировка
+
+[spec client]
+Order Type
+== Порядок
+
+[spec client]
+Bind Mode
+== Режим привязки
+
+[spec client]
+Button
+== Кнопка
+
+[spec client]
+Buttons
+== Кнопки
+
+[spec client]
+Edge Bind
+== Привязка у края
+
+[spec client]
+Edge in ms
+== Край, мс
+
+[spec client]
+Enable
+== Включить
+
+[spec client]
+Clear
+== Очистить
+
+[spec client]
+Reset
+== Сбросить
+
+[spec client]
+Repeat
+== Повторять
+
+[spec client]
+Without Repeat
+== Без повторов
+
+[spec client]
+Apply Mode
+== Режим применения
+
+[spec client]
+Apply Physics
+== Применить физику
+
+[spec client]
+Component
+== Компонент
+
+[spec client]
+Ratio
+== Соотношение
+
+[spec client]
+Max Length
+== Макс. длина
+
+[spec client]
+Ticks
+== Тики
+
+[spec client]
+Sound
+== Звук
+
+[spec client]
+API Endpoint
+== Адрес API
+
+[spec client]
+API Key
+== Ключ API
+
+[spec client]
+Models
+== Модели
+
+[spec client]
+Reasoning
+== Рассуждение
+
+[spec client]
+Workdir
+== Рабочая папка
+
+[spec client]
+Save Sessions
+== Сохранять сеансы
+
+[spec client]
+Show Main Page
+== Главная страница
+
+[spec client]
+Execution Settings
+== Настройки скриптов
+
+[spec client]
+Access To The Internet
+== Доступ в интернет
+
+[spec client]
+OS Commands
+== Команды системы
+
+[spec client]
+Sandbox
+== Песочница
+
+[spec client]
+Shell
+== Оболочка
+
+[spec client]
+File
+== Файл
+
+[spec client]
+Author
+== Автор
+
+[spec client]
+Description
+== Описание
+
+[spec client]
+Format
+== Формат
+
+[spec client]
+Output File Name
+== Имя выходного файла
+
+[spec client]
+Pick File
+== Выбрать файл
+
+[spec client]
+Unpick File
+== Убрать файл
+
+[spec client]
+Execute
+== Выполнить
+
+[spec client]
+Load
+== Загрузить
+
+[spec client]
+Save
+== Сохранить
+
+[spec client]
+Paste
+== Вставить
+
+[spec client]
+Saved TAS
+== Сохранённые TAS
+
+[spec client]
+GitHub Scripts
+== Скрипты GitHub
+
+[spec client]
+GitHub TASes
+== TAS с GitHub
+
+[spec client]
+Download
+== Скачать
+
+[spec client]
+Update List
+== Обновить список
+
+[spec client]
+Cancel
+== Отмена
+
+[spec client]
+Select script file
+== Выбор скрипта
+
+[spec client]
+No .lua/.txt files found
+== Файлы .lua/.txt не найдены
+
+[spec client]
+Put your scripts into the folder above
+== Помести скрипты в указанную папку
+
+[spec client]
+Folder: TAS (client profile)
+== Папка: TAS в профиле клиента
+
+[spec client]
+Name: %s
+== Имя: %s
+
+[spec client]
+Version: %s | %d
+== Версия: %s | %d
+
+[spec client]
+Git Hash: %s
+== Хеш Git: %s
+
+[spec client]
+%s Created: %s
+== %s Собран: %s
+
+[spec client]
+Created: n/a
+== Дата сборки: нет данных
+
+[spec client]
+Scripts: %d
+== Скрипты: %d
+
+[spec client]
+TASes: %d
+== Записи TAS: %d
+
+[BestClient]
+spec client Settings
+== Настройки spec client
+
+spec client Practice
+== Практика spec client
+
+[spec client]
+Above
+== Сверху
+
+[spec client]
+Below
+== Снизу
+
+[spec client]
+Top
+== Верх
+
+[spec client]
+Bottom
+== Низ
+
+[spec client]
+Left
+== Слева
+
+[spec client]
+Right
+== Справа
+
+[spec client]
+Center
+== Центр
+
+[spec client]
+North
+== Север
+
+[spec client]
+North-East
+== Северо-восток
+
+[spec client]
+North-West
+== Северо-запад
+
+[spec client]
+South
+== Юг
+
+[spec client]
+South-East
+== Юго-восток
+
+[spec client]
+South-West
+== Юго-запад
+
+[spec client]
+East
+== Восток
+
+[spec client]
+West
+== Запад
+
+[spec client]
+Always
+== Всегда
+
+[spec client]
+Never
+== Никогда
+
+[spec client]
+Only
+== Только
+
+[spec client]
+Only Left
+== Только слева
+
+[spec client]
+Only Right
+== Только справа
+
+[spec client]
+Both
+== Оба
+
+[spec client]
+Other
+== Другое
+
+[spec client]
+My
+== Мой
+
+[spec client]
+High
+== Высокая
+
+[spec client]
+Medium
+== Средняя
+
+[spec client]
+Low
+== Низкая
+
+[spec client]
+Very Low
+== Очень низкая
+
+[spec client]
+Ultra
+== Ультра
+
+[spec client]
+Max
+== Макс.
+
+[spec client]
+Minimal
+== Минимальный
+
+[spec client]
+Hide
+== Скрыть
+
+[spec client]
+Expand
+== Развернуть
+
+[spec client]
+Override
+== Заменить
+
+[spec client]
+Merge
+== Объединить
+
+[spec client]
+Base
+== Базовый
+
+[spec client]
+Static
+== Статичный
+
+[spec client]
+Random
+== Случайный
+
+[spec client]
+Smart
+== Умный
+
+[spec client]
+Smooth
+== Плавный
+
+[spec client]
+Mirror
+== Зеркальный
+
+[spec client]
+Spin
+== Вращение
+
+[spec client]
+Real
+== Настоящий
+
+[spec client]
+Hold
+== Удержание
+
+[spec client]
+Hold Always
+== Всегда удерживать
+
+[spec client]
+One Tick
+== Один тик
+
+[spec client]
+Every Tick
+== Каждый тик
+
+[spec client]
+Active player
+== Активный игрок
+
+[spec client]
+Active Dummy Freezes
+== Активный дамми во фризе
+
+[spec client]
+Dummy Freezes
+== Дамми во фризе
+
+[spec client]
+No freeze
+== Без фриза
+
+[spec client]
+Closest To Aim
+== Ближе к прицелу
+
+[spec client]
+Closest To Me
+== Ближе ко мне
+
+[spec client]
+Nearest To Aim
+== Ближе к прицелу
+
+[spec client]
+Nearest To FOV
+== Ближе к углу обзора
+
+[spec client]
+Nearest To Me
+== Ближе ко мне
+
+[spec client]
+Target
+== Цель
+
+[spec client]
+Helper
+== Помощник
+
+[spec client]
+Rescue + IDs
+== Спасение + ID
+
+[spec client]
+Rescue + Nearby
+== Спасение + рядом
+
+[spec client]
+Previous Spawn
+== Предыдущий спавн
+
+[spec client]
+Last Active
+== Последний активный
+
+[spec client]
+Per-Dummy
+== Для каждого дамми
+
+[spec client]
+Follow Coordinates
+== Следовать к точке
+
+[spec client]
+Follow Player
+== Следовать за игроком
+
+[spec client]
+Free Cam
+== Свободная камера
+
+[spec client]
+Coordinates
+== Координаты
+
+[spec client]
+Screen coordinates
+== Экранные координаты
+
+[spec client]
+Cursor
+== Курсор
+
+[spec client]
+In Game
+== В игре
+
+[spec client]
+In ClickGUI
+== В меню
+
+[spec client]
+In Game+ClickGUI
+== В игре и меню
+
+[spec client]
+Group
+== Группа
+
+[spec client]
+Peas
+== Отдельные блоки
+
+[spec client]
+Peas+Gradient
+== Блоки с градиентом
+
+[spec client]
+DDNet Group
+== Группа DDNet
+
+[spec client]
+DDNet Peas
+== Блоки DDNet
+
+[spec client]
+Name Length
+== Длина имени
+
+[spec client]
+History
+== Порядок включения
+
+[spec client]
+Hookable
+== Цепляемый
+
+[spec client]
+Unhookable
+== Нецепляемый
+
+[spec client]
+Tee Hook
+== Крюк по игрокам
+
+[spec client]
+Tile Hook
+== Крюк по стенам
+
+[spec client]
+Legs
+== Ноги
+
+[spec client]
+Guns
+== Оружие
+
+[spec client]
+Emotions
+== Эмоции
+
+[spec client]
+Emotes
+== Эмоции
+
+[spec client]
+Emote
+== Эмоция
+
+[spec client]
+Inputs
+== Управление
+
+[spec client]
+Nickname/Clan
+== Ник/Клан
+
+[spec client]
+/w Chat
+== Личный чат /w
+
+[spec client]
+Admin
+== Администратор
+
+[spec client]
+Moderator
+== Модератор
+
+[spec client]
+Strong
+== Сильный
+
+[spec client]
+Weak
+== Слабый
+
+[spec client]
+War
+== Война
+
+[spec client]
+Lag
+== Лаг
+
+[spec client]
+Chaos
+== Хаос
+
+[spec client]
+Red
+== Красный
+
+[spec client]
+Blue
+== Синий
+
+[spec client]
+Arrow
+== Стрелка
+
+[spec client]
+Dotted Arrow
+== Пунктирная стрелка
+
+[spec client]
+Dotted Box
+== Пунктирная рамка
+
+[spec client]
+Dotted box
+== Пунктирная рамка
+
+[spec client]
+Dotted line
+== Пунктирная линия
+
+[spec client]
+Line
+== Линия
+
+[spec client]
+Filled
+== С заливкой
+
+[spec client]
+Edge
+== Край
+
+[spec client]
+Health
+== Здоровье
+
+[spec client]
+Armor
+== Броня
+
+[spec client]
+Ninja
+== Ниндзя
+
+[spec client]
+Rifle
+== Лазер
+
+[spec client]
+Shotgun (Freeze)
+== Дробовик (фриз)
+
+[spec client]
+Death
+== Смерть
+
+[spec client]
+Finish
+== Финиш
+
+[spec client]
+RT Pathfinder
+== Поиск пути онлайн
+
+[spec client]
+Custom ID
+== Свой ID
+
+[spec client]
+Hook
+== Крюк
+
+[spec client]
+Time
+== Время
+
+[spec client]
+RTime
+== Время гонки
+
+[spec client]
+GTime
+== Время расчёта
+
+[spec client]
+Nodes
+== Узлы
+
+[spec client]
+Expansions
+== Раскрытия
+
+[spec client]
+Memory
+== Память
+
+[spec client]
+CMemory
+== Сжатая память
+
+[spec client]
+Sent Pkg/s
+== Отправлено, пак./с
+
+[spec client]
+Received Pkg/s
+== Получено, пак./с
+
+[spec client]
+Sent Mb/s
+== Отправлено, Мбит/с
+
+[spec client]
+Received Mb/s
+== Получено, Мбит/с
+
+[spec client]
+Ping Low
+== Мин. пинг
+
+[spec client]
+Ping Mean
+== Средний пинг
+
+[spec client]
+Ping High
+== Макс. пинг
+
+[spec client]
+PPS Low
+== Мин. PPS
+
+[spec client]
+PPS Mean
+== Средний PPS
+
+[spec client]
+PPS High
+== Макс. PPS
+
+[spec client]
+FPS Low
+== Мин. FPS
+
+[spec client]
+FPS Mean
+== Средний FPS
+
+[spec client]
+FPS High
+== Макс. FPS
+
+[spec client]
+Follow
+== Следовать
+
+[spec client]
+Left WB
+== Левый ВБ
+
+[spec client]
+Right WB
+== Правый ВБ
+
+[spec client]
+None
+== Нет
+
+[spec client]
+Off
+== Выкл.
+
+[spec client]
+On
+== Вкл.
+
+[spec client]
+All
+== Все
+
+[spec client]
+Normal
+== Обычный
+
+[spec client]
+Stop execution
+== Остановить скрипт
+
+[spec client]
+Search...
+== Поиск...
+
+[spec client]
+value...
+== значение...
+
+[spec client]
+bind...
+== клавиша...
+
+[spec client]
+watermark...
+== подпись...
+
+[spec client]
+Let Helpers drive your currently selected player, including the main connection. Turn off to return to manual controls. TAS keeps priority.
+== Помощники управляют выбранным игроком, включая основного. Выключи для ручного управления. TAS сохраняет приоритет.
+
+[spec client]
+Keep pressure on opponents, use hooks towards freeze and repeat throws after confirmed thaw.
+== Давить на противников, тянуть крюком к фризу и повторять броски после подтверждённой разморозки.
+
+[spec client]
+Follow targets across thin ordinary freeze only with a proven exit and safe landing. Never deep/live freeze, death or teleports.
+== Преследовать через обычный фриз только с проверенным выходом и безопасным приземлением. Глубокий/живой фриз, смерть и телепорты запрещены.
+
+[spec client]
+Unfreeze local players, friends and trusted allies while travelling or guarding. Hook them out and time a hammer at the freeze exit. Never rescue opponents.
+== Спасать своих игроков, друзей и союзников в пути и на охране: вытягивать крюком и бить молотом на выходе из фриза. Не спасать противников.
+
+[spec client]
+Use owned ranged weapons for verified shots: shotgun pulls, grenade knockback and laser rescue. Keeps hammer for close hits and never unfreezes enemies.
+== Проверенные выстрелы: притягивание дробовиком, толчок гранатой, спасение лазером. Вблизи — молот. Врагов не размораживает.
+
+[spec client]
+Use the currently controlled player's ID as Main ID.
+== Считать главным того игрока, которым ты сейчас управляешь.
+
+[spec client]
+Player ID to escort when no rescue or attack takes priority.
+== ID игрока для сопровождения, когда нет более важного спасения или атаки.
+
+[spec client]
+Target opponents automatically. Excludes local players, Main, friends, allies and Untarget IDs.
+== Автовыбор противников. Свои игроки, главный, друзья, союзники и исключённые ID защищены.
+
+[spec client]
+Player IDs to attack, or to exclude when All Target is on.
+== ID для атаки. При включённом «Все — цели» это список исключений.
+
+[spec client]
+Rescue frozen teammates (unfreeze / hook them out).
+== Размораживать союзников и вытаскивать их крюком из фриза.
+
+[spec client]
+Rescue frozen players except opponents and excluded IDs. Main remains an ally.
+== Спасать замороженных, кроме противников и исключённых ID. Главный остаётся союзником.
+
+[spec client]
+Player IDs to rescue, or to exclude when All Rescue is on.
+== ID для спасения. При включённом «Спасать всех» это список исключений.
+
+[spec client]
+Dummy slots Helpers may control. Empty means all inactive slots.
+== Слоты дамми под управлением помощников. Пусто — все неактивные слоты.
+
+[spec client]
+Follow a target or hold the left wayblock, spawn or right wayblock. Use Set here to mark an exact position.
+== Следовать за целью или занять левый ВБ, спавн, правый ВБ. «Задать здесь» сохраняет точную позицию.
+
+[spec client]
+Defend the platform against all opponents, including the edges. Keeps friends, allies and Untarget IDs safe. Rescue teammates still works.
+== Защищать площадку и её края. Друзья, союзники и исключённые ID защищены. Спасение союзников продолжает работать.
+
+[spec client]
+Distance from the selected WB or Spawn mark to watch, in map tiles.
+== Радиус охраны от метки ВБ или спавна в тайлах карты.
+
+[spec client]
+Save your current safe position for this map and block zone.
+== Сохранить текущую безопасную позицию для этой карты и зоны блока.
+
+[spec client]
+Clear the selected mark and find a safe platform near spawn again.
+== Сбросить выбранную метку и снова найти безопасную площадку рядом со спавном.
+
+[spec client]
+Respawn a helper that stays six tiles below its objective after falling. The active player and slot 0 are protected.
+== Респавнить помощника, оставшегося на шесть тайлов ниже цели. Активный игрок и слот 0 защищены.
+
+[spec client]
+Kill an inactive helper after the freeze timeout. Turn off to wait for rescue without a freeze timer. Independent of Kill on fall; never kills the active player or slot 0.
+== Килл неактивного помощника по таймеру фриза. Выключи, чтобы ждать спасения. Не зависит от килла при падении. Активный игрок и слот 0 защищены.
+
+[spec client]
+Seconds continuously frozen before Auto kill in freeze. Switching the timer off clears its countdown.
+== Секунды непрерывного фриза до автокилла. Выключение таймера сбрасывает отсчёт.
+
+[spec client]
+Share successful detours between helpers and remember stalls and freeze contacts on this map. Stored locally.
+== Помощники делятся удачными обходами, запоминают застревания и касания фриза на этой карте. Данные хранятся локально.
+
+[spec client]
+Distance thresholds for fire / hook / target / rescue.
+== Пороги дистанции для удара, крюка, выбора цели и спасения.
+
+[spec client]
+Maximum distance for a hammer attempt.
+== Максимальная дистанция удара молотом.
+
+[spec client]
+Max player hook distance. Terrain hooks use the server's hook length.
+== Дальность крюка по игрокам. Для стен используется серверная длина крюка.
+
+[spec client]
+Max distance the main dummy may keep from you.
+== Максимальное расстояние главного дамми от тебя.
+
+[spec client]
+Max distance at which the bot engages a target.
+== Максимальная дистанция для атаки цели.
+
+[spec client]
+Max distance to reach a rescue target.
+== Максимальная дистанция до игрока для спасения.
+
+[spec client]
+Distance at which the bot stops moving.
+== Дистанция, на которой бот прекращает движение.
+
+[spec client]
+Stop following Main inside this radius; resume when outside.
+== Остановиться в этом радиусе от главного и продолжить сопровождение за его пределами.
+
+[spec client]
+Open the client profile folder.
+== Открыть папку профиля клиента.
+
+[spec client]
+Switch the interface to Russian.
+== Переключить интерфейс на русский язык.
+
+[spec client]
+Switch the interface to English.
+== Переключить интерфейс на английский язык.
+
+[spec client]
+Interface language. Changes apply immediately.
+== Язык интерфейса. Изменения применяются сразу.
+
+[spec client]
+Client identity and binary info.
+== Данные о клиенте и его сборке.
+
+[spec client]
+Client identity: name, version and git hash (real or spoofed).
+== Название, версия и хеш Git: настоящие или подменённые.
+
+[spec client]
+Show the spoofed client identity instead of the real one.
+== Показывать подменённые данные клиента вместо настоящих.
+
+[spec client]
+Binary info, scripts/TASes counts and the client profile folder.
+== Сведения о сборке, количество скриптов и TAS, папка профиля клиента.
+
+[spec client]
+Show the spec client logo icon.
+== Показывать значок spec client.
+
+[spec client]
+Draw the spec client logo next to compatible users' nameplates.
+== Показывать значок spec client у имён пользователей совместимых клиентов.
+
+[spec client]
+Show how many compatible users are on each server (detected by Nickname/Clan, no connection needed).
+== Число пользователей совместимых клиентов на сервере. Определяется по нику/клану, без подключения.
+
+[spec client]
+How this client reveals itself as a spec client user (v2 only). Every channel is always decoded on receive.
+== Как клиент объявляет себя пользователем spec client (только v2). Приём всегда проверяет все каналы.
+
+[spec client]
+Resource usage sparklines.
+== Графики использования ресурсов.
+
+[spec client]
+RAM usage history.
+== История использования памяти.
+
+[spec client]
+CPU usage history.
+== История загрузки процессора.
+
+[spec client]
+FPS history sparkline.
+== График частоты кадров.
+
+[spec client]
+Ping history sparkline.
+== График пинга.
+
+[spec client]
+GUI and line visuals.
+== Оформление меню и линий.
+
+[spec client]
+Master switch: off = built-in default look.
+== Главный переключатель. Выключен — стандартная тема spec client.
+
+[spec client]
+Show the ClickGUI tooltips.
+== Показывать подсказки в меню.
+
+[spec client]
+Global line-render settings shared by all features.
+== Общие настройки линий для всех функций.
+
+[spec client]
+Agent working directory (empty = the client profile folder).
+== Рабочая папка ассистента. Пусто — папка профиля клиента.
+
+[spec client]
+Persist chats as JSON files in the Sessions folder in the client profile.
+== Сохранять чаты в файлах JSON в папке Sessions профиля клиента.
+
+[spec client]
+Download the script to the Scripts folder in the client profile.
+== Скачать скрипт в папку Scripts профиля клиента.
+
+[spec client]
+Download the .tas file to the TAS folder in the client profile.
+== Скачать файл .tas в папку TAS профиля клиента.
+
+[spec client]
+Saved .tas files in the client profile. Click Load to open one in the TAS panel.
+== Записи .tas в профиле клиента. Нажми «Загрузить», чтобы открыть запись в панели TAS.
+
+block / rescue / aled
+== блок / спасение / алед

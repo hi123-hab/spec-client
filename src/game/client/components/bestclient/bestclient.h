@@ -1,0 +1,146 @@
+/* Copyright © 2026 BestProject Team */
+#ifndef GAME_CLIENT_COMPONENTS_BESTCLIENT_BESTCLIENT_H
+#define GAME_CLIENT_COMPONENTS_BESTCLIENT_BESTCLIENT_H
+
+#include <base/color.h>
+#include <base/vmath.h>
+
+#include <engine/client/enums.h>
+#include <engine/graphics.h>
+
+#include <game/client/component.h>
+#include <game/teamscore.h>
+
+#include "changelog.h"
+#include "menu_media_background.h"
+#include "shared_gunpacks.h"
+
+#include <memory>
+#include <string>
+#include <vector>
+
+class IHttpRequest;
+class IConfigManager;
+class IStorage;
+
+class CTeeRenderInfo;
+
+constexpr float BESTCLIENT_LOCAL_HAMMER_HIT_RADIUS = 120.0f;
+
+bool BestClientShouldMuteOthersHookSound(int SoundId, bool MuteEnabled, bool LocalJustGrabbed);
+bool BestClientShouldMuteOthersHammerHitSound(bool MuteEnabled, bool IsOtherPlayer);
+bool BestClientShouldMuteOthersHammerWorldSound(int SoundId, bool MuteEnabled, bool IsOtherPlayer);
+bool BestClientShouldMuteOthersAirJumpSound(bool MuteEnabled, bool IsOtherPlayer);
+bool BestClientIsLocalHammerHitEvent(vec2 HitPos, bool LocalJustFired, vec2 LocalPos, float Radius = BESTCLIENT_LOCAL_HAMMER_HIT_RADIUS);
+
+class CGameClient;
+class IGraphics;
+struct CDataSprite;
+bool BestClientShouldEnchant(const CGameClient *pGameClient, int ClientId, bool Weapon = false);
+void BestClientDrawGlint(IGraphics *pGraphics, vec2 Center, vec2 Size, float Angle, float Time, float Alpha, int Flip = 0, const CDataSprite *pSprite = nullptr, bool Weapon = false, bool Preview = false);
+void BestClientSetSkinPreview(CTeeRenderInfo &Info, float Time);
+
+void BestClientPlayAirJump(CGameClient *pGameClient, int ClientId, vec2 Pos, float Alpha, float Volume);
+void BestClientPlayHammerHit(CGameClient *pGameClient, vec2 Pos, float Alpha, float Volume, int ClientId);
+
+class CBestClient : public CComponent
+{
+	CMenuMediaBackground m_MenuMediaBackground;
+	CChangelog m_Changelog;
+	CSharedGunpacks m_SharedGunpacks;
+	std::vector<std::string> m_vChatMuteParts;
+	bool m_GoresHeavyWeapon = false;
+	bool m_AbsoluteMenuCursor = false;
+#if !defined(CONF_PLATFORM_ANDROID) && !defined(CONF_PLATFORM_IOS)
+	int m_PreviousMenuCursorVisibility = 0;
+#endif
+
+	int m_aAutoTeamLockLastTeam[NUM_DUMMIES] = {TEAM_FLOCK, TEAM_FLOCK};
+	int64_t m_aAutoTeamLockDeadlineTick[NUM_DUMMIES] = {};
+	bool m_aAutoTeamLockPending[NUM_DUMMIES] = {};
+	int m_SpecMovedActiveTick = -1;
+	int m_SpecMovedLastTick = -1;
+	float m_SpecMovedNotifyTime = -999.0f;
+	bool m_SavesNotifySchedule = false;
+	int64_t m_SavesNotifyDeadline = 0;
+
+	std::shared_ptr<IHttpRequest> m_pFindHoursTask;
+	char m_aFindHoursPlayer[MAX_NAME_LENGTH]{};
+
+	float m_HudMaxFpsWindow = 0.0f;
+	float m_HudMaxFpsShortest = 1.0f;
+	int m_HudMaxFps = 1;
+	int m_DynamicCameraClientId = -1;
+	float m_DynamicCameraAngle = 0.0f;
+	SScreenRotation m_DynamicCameraRotation;
+
+	void UpdateFindHours();
+	void ResetFindHours();
+	static void SaveUiThemeFileCallback(IConfigManager *pConfigManager, void *pUserData);
+	static void SaveChatMutePartsCallback(IConfigManager *pConfigManager, void *pUserData);
+
+public:
+	int Sizeof() const override { return sizeof(*this); }
+
+	void OnInit() override;
+	void OnShutdown() override;
+	void OnReset() override;
+	void OnMapLoad() override;
+	void OnUpdate() override;
+	void OnNewSnapshot() override;
+	void OnStateChange(int NewState, int OldState) override;
+	void OnConsoleInit() override;
+
+	CMenuMediaBackground &MenuMediaBackground() { return m_MenuMediaBackground; }
+	const CMenuMediaBackground &MenuMediaBackground() const { return m_MenuMediaBackground; }
+	CChangelog &Changelog() { return m_Changelog; }
+	void OnGunpackLoaded(const char *pPath, const CImageInfo *pStock);
+	IGraphics::CTextureHandle HeldWeaponTexture(int ClientId, int Weapon, bool Ghost);
+	CSharedGunpacks::SHookTextures HookTextures(int ClientId);
+	IGraphics::CTextureHandle SpectatedCursorTexture(int ClientId, int Weapon);
+
+	bool ApplyFrozenSkin(CTeeRenderInfo &RenderInfo, bool Frozen);
+
+	void EnsureAudioDefaultPack();
+
+	void UpdateAbsoluteMenuCursor(bool MenuActive);
+	bool AbsoluteMenuCursorActive() const { return m_AbsoluteMenuCursor; }
+
+	void UpdateGoresMode();
+	void OnGoresFireInput(int Pressed);
+
+	void UpdateAutoTeamLock();
+	void UpdateSpecMovedNotify();
+	void RenderSpecMovedNotify();
+	void UpdateDynamicCamera();
+	void PrepareDynamicCamera(const CComponent *pComponent);
+	vec2 DynamicCameraCursorPosition(const CScreenRect &Screen, vec2 Target) const;
+	const SScreenRotation &DynamicCameraRotation() const { return m_DynamicCameraRotation; }
+
+	void OnClientNameChanged(int ClientId, const char *pNewName, const char *pNewClan);
+	bool IsChatMutedByNamePart(int ClientId, int Team) const;
+	bool SetChatMutePart(const char *pPart, bool Muted);
+
+	int HudFramesPerSecond(float FrameTimeAverage);
+
+	void CopyPlayerSkin(int ClientId);
+	bool CanCopyGunpack(int ClientId) const;
+	void CopyGunpack(int ClientId);
+	void FetchFindHours(const char *pName);
+};
+
+float BestClientScoreboardPlayerPopupHeight(const class CGameClient *pGameClient, bool IsLocal, bool IsSpectatorRow, int ClientId, bool ShowCopyGunpack);
+
+float BestClientTeeRenderSize(const class CGameClient *pGameClient, int ClientId);
+void BestClientRenderRealHitbox(class IGraphics *pGraphics, class CGameClient *pGameClient, int ClientId, vec2 Position);
+void BestClientRenderVotePercentages(class CUi *pUi, class ITextRender *pTextRender, const class CUIRect &Bars, int Yes, int No, int Total);
+void BestClientRenderIndicatorIcon(class IGraphics *pGraphics, const class CUIRect &Rect, bool Developer = false, bool Fake = false, bool Light = false, ColorRGBA Color = ColorRGBA(1.0f, 1.0f, 1.0f, 1.0f));
+void BestClientRenderIndicatorImage(class IGraphics *pGraphics, const class CUIRect &Rect, int ImageId, ColorRGBA Color = ColorRGBA(1.0f, 1.0f, 1.0f, 1.0f));
+void BestClientRenderRushieIcon(class IGraphics *pGraphics, const class CUIRect &Rect);
+
+constexpr const char *BESTCLIENT_BETTER_FONT_FACE = "ActayWide Bold";
+void BestClientApplyMenuFont(class ITextRender *pTextRender);
+void BestClientRefreshMenuFont(class CGameClient *pGameClient);
+bool BestClientOpenDemoInNewClient(IStorage *pStorage, const char *pAbsoluteDemoPath);
+
+#endif
